@@ -1,306 +1,306 @@
 {
-  "generated_at": "2026-12-06T13:11:58.317519+00:00",
+  "generated_at": "2026-12-06T21:44:40.576085+00:00",
   "article_count": 30,
   "articles": [
     {
-      "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
-      "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-      "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
-      "published_at": "2026-12-06T13:01:00+00:00",
-      "source": "Numerama",
-      "category": "Tech",
-      "id": "b71da5e82c9b"
-    },
-    {
-      "title": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html",
-      "summary": "La fiscalité sur les milliardaires n’est pas suffisante pour corriger les inégalités extrêmes, affirme l’économiste Mariana Mazzucato, dans une tribune au « Monde ». Elle appelle à une « pré-distribution » afin que, en amont l’Etat, les travailleurs et la société partagent équitablement la richesse qu’ils contribuent à créer.",
-      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/373b59e_upload-1-poskrjrwnpsg-frame-819.jpg",
-      "published_at": "2026-12-06T14:00:04+01:00",
-      "source": "Le Monde Politique",
-      "category": "Sport",
-      "id": "a164f4530abc"
-    },
-    {
-      "title": "Israël : Gadi Eisenkot s’attend à présenter son gouvernement ce dimanche",
-      "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-sattend-a-presenter-son-gouvernement-ce-dimanche-20261206_NJIJX4MICVEILGWCLVYYK6AH4E/",
-      "summary": "Le rival de Benyamin Nétanyahou attend la décision de la direction religieuse d’un parti ultra-orthodoxe, sur fond de débat sur l’exemption de service militaire pour les étudiants de la Torah, dimanche 6 décembre, pour faire son annonce.",
+      "title": "Israël : Gadi Eisenkot annonce avoir un gouvernement pour remplacer Nétanyahou",
+      "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/",
+      "summary": "Le général à la retraite, dont le bloc anti-Nétanyahou a remporté les élections générales le 27 octobre, a annoncé ce dimanche 6 décembre qu’il allait former un «gouvernement d’urgence» minoritaire pour remplacer au plus vite celui de l’actuel Premier ministre.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-06T12:51:44+00:00",
+      "published_at": "2026-12-06T21:35:44+00:00",
       "source": "Libération",
       "category": "Politique",
-      "id": "7a4afa51d23e"
+      "id": "61c984c5a4a8"
     },
     {
-      "title": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
-      "url": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
-      "summary": "Le Français de 24 ans a conclu ses premiers championnats du monde en petit bassin par une troisième place, dimanche, à Pekin, aux côtés de Lysander Osman, Carl Aït Kaci et Maxime Grousset. Les Etats-Unis se sont imposés devant la Russie.",
-      "image": "https://img.lemde.fr/2026/12/06/108/0/3811/1905/644/322/60/0/fe9372a_ftp-1-qnvswbuakdif-afp-d9m97zq.jpg",
-      "published_at": "2026-12-06T13:49:06+01:00",
+      "title": "Qui est Gadi Eisenkot, l’homme qui doit succéder à Benyamin Nétanyahou en Israël ?",
+      "url": "https://www.lemonde.fr/videos/video/2026/12/06/qui-est-gadi-eisenkot-l-homme-qui-doit-succeder-a-benyamin-netanyahou-en-israel_6808690_1669089.html",
+      "summary": "Après des semaines de négociations, Gadi Eisenkot, 66 ans, vient de soumettre un gouvernement de coalition à la Knesset, le parlement israélien.",
+      "image": "https://img.lemde.fr/2026/11/08/545/0/6545/3272/644/322/60/0/3fe596f_ftp-1-96dfzs1ekvnw-1833a580131e4ebcb1cb2f9fa87ac9a5-0-7ae7a3e67720433f9b2c2438e01d5877.jpg",
+      "published_at": "2026-12-06T22:21:20+01:00",
+      "source": "Le Monde Inter",
+      "category": "Politique",
+      "id": "d0101681dcfe"
+    },
+    {
+      "title": "EN DIRECT, présidentielle 2027 | Suivez la campagne, du décryptage de notre enquête électorale au premier meeting de Raphaël Glucksmann",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-la-campagne-du-decryptage-de-notre-enquete-electorale-au-premier-meeting-de-raphael-glucksmann_6818550_823448.html",
+      "summary": "L’essayiste a tenté de battre le rappel de l’électorat socialiste, dimanche à Paris. Marine Le Pen était à Rome pour acter son rapprochement avec Giorgia Meloni.",
+      "image": "https://img.lemde.fr/2026/12/06/326/0/2918/1459/644/322/60/0/9fecd94_upload-1-e5kwezetqdna-l1180819.JPG",
+      "published_at": "2026-12-06T21:57:58+01:00",
+      "source": "Le Monde Politique",
+      "category": "Politique",
+      "id": "0300b26daf71"
+    },
+    {
+      "title": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+      "url": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
+      "summary": "À Port-au-Prince en Haïti, des soldats salvadoriens patrouillent dans des quartiers longtemps contrôlés par les gangs armés. Envoyés par le président Nayib Bukele, ils permettent à certains habitants de rentrer chez eux, mais la menace criminelle des gangs reste omniprésente.",
+      "image": "https://www.franceinfo.fr/pictures/57QMYth9XLmXpR7HYpgU4FyjEUU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b15c4b979f2a042024475.jpg",
+      "published_at": "2026-12-06T21:31:53+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "9158ab2747ad"
+    },
+    {
+      "title": "Rencontre à Rome : entre Marine Le Pen et Giorgia Meloni, je t’extrême moi non plus",
+      "url": "https://www.liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU/",
+      "summary": "En déplacement à Rome ce dimanche 6 décembre, la candidate d’extrême droite a rencontré la présidente du Conseil italien à l’occasion du grand raout de Fratelli d’Italia, semé de références fascisantes. Elle y a préfiguré une alliance des nationalistes pour faire basculer les équilibres politiques européens.",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
+      "published_at": "2026-12-06T20:25:03+00:00",
+      "source": "Libération",
+      "category": "Politique",
+      "id": "88f3cd3b62f4"
+    },
+    {
+      "title": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileur qui fait parler les plus grands criminels",
+      "url": "https://www.franceinfo.fr/replay-radio/cold-cases-la-science-face-au-crime/expliquer-n-est-pas-excuser-audrey-renard-la-profileur-qui-fait-parler-les-plus-grands-criminels_8317473.html#xtor=RSS-3-[lestitres]",
+      "summary": "Alors que plusieurs affaires de \"cold cases\" font la une de l’actualité, un autre service clé se trouve au cœur de ces investigations : un pôle de la gendarmerie nationale qui étudie le profil des criminels. Audrey Renard, profiler, le dirige. Elle s'est notamment plongée au cours de sa carrière dans les dossiers Michel Fourniret, Jonathann Daval ou encore Nordahl Lelandais.",
+      "image": "https://www.franceinfo.fr/pictures/Hfbtxey0hlvfS8d97AfklgEvCcw/0x123:1256x830/432x243/filters:format(jpg)/2026/12/06/6b15bacae4d7b360171919.png",
+      "published_at": "2026-12-06T21:23:29+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "bbf8accde840"
+    },
+    {
+      "title": "EN IMAGES – Les Trans Musicales 2026 : la carte blanche du photographe Samuel Kirszenbaum",
+      "url": "https://www.liberation.fr/culture/musique/en-images-les-trans-musicales-2026-la-carte-blanche-du-photographe-samuel-kirszenbaum-20261206_Y7KVPHNODFEEXOVOQ6ZBVYTB5M/",
+      "summary": "Entre les gouttes de sueurs, de boissons et de ferveur, Samuel tire le portrait de ses rencontres et d’une foule emportée au festival rennais, qui a eu lieu du mercredi 2 au dimanche 6 décembre.",
+      "image": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=1200",
+      "published_at": "2026-12-06T20:19:58+00:00",
+      "source": "Libération",
+      "category": "Culture",
+      "id": "791cc34211b8"
+    },
+    {
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'ancien général dispose d'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l'Assemblée israélienne. S'il l'obtient, il deviendra le quinzième premier ministre de l'Etat d'Israël et succédera à Benyamin Nétanyahou, en poste depuis décembre 2022.",
+      "image": "https://www.franceinfo.fr/pictures/XgC3xqnTilV-LVNgqYisUZCND3o/0x234:4500x2765/432x243/filters:format(jpg)/2026/12/06/6b15ba48185a9396006437.jpg",
+      "published_at": "2026-12-06T21:11:29+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "40b0d39b2e6d"
+    },
+    {
+      "title": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
+      "summary": "Malgré des promesses non tenues sur la limitation des mandats, Adama Barrow s’impose face à une opposition fragmentée dans un contexte de préoccupations économiques et sociales persistantes.",
+      "image": "https://img.lemde.fr/2026/12/05/377/0/4517/2258/644/322/60/0/1bdbf89_ftp-1-ruprf35aj3np-2026-12-05t122623z-390177964-rc2m1paw7l06-rtrmadp-3-gambia-election.JPG",
+      "published_at": "2026-12-06T21:09:56+01:00",
       "source": "Le Monde",
       "category": "Politique",
-      "id": "17f707db3f37"
+      "id": "15e4b4266cfe"
     },
     {
-      "title": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
-      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-      "summary": "Le candidat Horizons a admis traverser un trou d'air, tout en minimisant l'importance des intentions de vote à cinq mois du scrutin, et en martelant sa détermination à poursuivre sa campagne.",
-      "image": "https://www.franceinfo.fr/pictures/hmB1dVntB32iBDMvwPJ6OTZOIHA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/06/6b1555253c832033235382.jpg",
-      "published_at": "2026-12-06T13:45:04+01:00",
+      "title": "Procès de Bolloré pour corruption : en Afrique, le milliardaire est loin d’avoir perdu sa mainmise",
+      "url": "https://www.liberation.fr/idees-et-debats/editorial/proces-de-bollore-pour-corruption-en-afrique-le-milliardaire-est-loin-davoir-perdu-sa-mainmise-20261206_7X3FOJYOG5FN7AXOJBRSKI7ZMY/",
+      "summary": "Alors que le milliardaire d’extrême droite comparait ce lundi 7 décembre à Paris pour corruption au Togo et abus de confiance en Guinée, «Libération» a enquêté sur sa stratégie d’expansion médiatique sur le continent africain. Une mainmise inquiétante qui rappelle son influence en France.",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
+      "published_at": "2026-12-06T20:07:45+00:00",
+      "source": "Libération",
+      "category": "Sport",
+      "id": "05b306f3df3e"
+    },
+    {
+      "title": "\"Désordre\" et \"destruction\" : François Bayrou attaque frontalement le programme de David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/francois-bayrou/desordre-et-destruction-francois-bayrou-attaque-frontalement-le-programme-de-david-lisnard_8317467.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'ancien Premier ministre estime que le candidat Nouvelle Energie ne pourra pas \"l'emporter\" à la présidentielle. \"Le fond de ce que je pense est que la France ne se laissera pas entraîner dans ce qu'ils appellent l'ultralibéralisme\", a-t-il déclaré sur BFMTV dimanche.",
+      "image": "https://www.franceinfo.fr/pictures/qGPN9FYfPfGj5PrGcFLo3HjniTA/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/06/6b15beefdce9a632748861.jpg",
+      "published_at": "2026-12-06T21:04:08+01:00",
       "source": "France Info",
       "category": "Politique",
-      "id": "48ad301f0410"
+      "id": "d8ec4f805b6b"
     },
     {
-      "title": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
-      "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html#xtor=RSS-3-[lestitres]",
-      "summary": "Mathieu Lefèvre juge également que La France insoumise devrait \"désavouer\" et \"exclure\" son député, après un article du \"Figaro\" sur des messages échangés entre ce dernier et des militants antifascistes mis en cause dans l'enquête sur la mort du militant d'extrême droite.",
-      "image": "https://www.franceinfo.fr/pictures/DN0_P5i2rHhlKdVDla9LCCxBZNY/0x0:4818x2710/432x243/filters:format(jpg)/2026/12/06/6b154b7599ae4953037126.jpg",
-      "published_at": "2026-12-06T13:40:01+01:00",
-      "source": "France Info",
+      "title": "Le duo londonien Milkweed : «Avec la musique expérimentale, tout peut arriver : les trucs les plus lamentables comme les plus excitants»",
+      "url": "https://www.liberation.fr/culture/musique/le-duo-londonien-milkweed-avec-la-musique-experimentale-tout-peut-arriver-les-trucs-les-plus-lamentables-comme-les-plus-excitants-20261206_WHNPKCGQSFBJFO6ZNCNW76GLZA/",
+      "summary": "Toujours en quête de sources sur lesquelles échafauder leurs chansons, les deux radicaux libres, de passage en France cette semaine, forment une bizarrerie miraculeuse de la scène folk londonienne.",
+      "image": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=1200",
+      "published_at": "2026-12-06T20:00:00+00:00",
+      "source": "Libération",
+      "category": "Culture",
+      "id": "4f4133f1994e"
+    },
+    {
+      "title": "Mort à 100 ans de la Française Frania Eisenbach Haverland, une des dernières rescapées de la Shoah",
+      "url": "https://www.liberation.fr/sciences/histoire/mort-a-100-ans-de-la-francaise-frania-eisenbach-haverland-une-des-dernieres-rescapees-de-la-shoah-20261206_AISKLYWGH5ENZELFNMUSDIJOVA/",
+      "summary": "Déportée à 17 ans, la rescapée née en Pologne a survécu à quatre camps nazis avant de s’établir en France et de raconter son histoire dans un souci de mémoire et de transmission. Elle est morte vendredi 4 décembre.",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
+      "published_at": "2026-12-06T19:53:08+00:00",
+      "source": "Libération",
       "category": "Politique",
-      "id": "e78ee2170818"
+      "id": "f45b77513872"
     },
     {
-      "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
-      "url": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
-      "summary": "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka. Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées.",
-      "image": "https://img.lemde.fr/2026/12/06/250/0/3000/1500/644/322/60/0/06e6ad5_ftp-1-h13h3lzkasol-c42118f5dcd74a12bd03fc31e0453d2d-0-fb9f44208c134912a86eaf77f69d2f1d.jpg",
-      "published_at": "2026-12-06T13:39:36+01:00",
+      "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+      "summary": "Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une possible réorientation de l’Union européenne.",
+      "image": "https://img.lemde.fr/2026/12/06/124/0/3000/1500/644/322/60/0/a016b31_ftp-1-qx81dygyysqr-57662e18afad430cbf78a0624d6e9bfc-0-43e4312274104c46abb41dacaf50d171.jpg",
+      "published_at": "2026-12-06T20:24:33+01:00",
       "source": "Le Monde",
       "category": "Politique",
-      "id": "4fd529a1dec7"
+      "id": "4026a10359d4"
     },
     {
-      "title": "\"Une vie ôtée n'est pas quelque chose que l'on fête\" : un homme tué par un peloton d'exécution au Texas, une première depuis 1945",
-      "url": "https://www.franceinfo.fr/monde/usa/une-vie-otee-n-est-pas-quelque-chose-que-l-on-fete-un-homme-tue-par-un-peloton-d-execution-au-texas-une-premiere-depuis-1945_8317107.html#xtor=RSS-3-[lestitres]",
-      "summary": "Pour la première fois depuis la fin de la Seconde guerre mondiale, l’armée américaine a fusillé un condamné à mort, Nidal Hasan, auteur de l’attentat djihadiste qui avait fait 13 morts dans une base militaire du Texas en 2009. Il a été exécuté sur cette même base dans la soirée du samedi 5 décembre.",
-      "image": "https://www.franceinfo.fr/pictures/Y3IhvQ9ww3njln9H_VUfHahEkPM/0x44:1218x729/432x243/filters:format(jpg)/2026/12/06/6b1555aa36ba1251506339.png",
-      "published_at": "2026-12-06T13:32:01+01:00",
-      "source": "France Info",
+      "title": "Raphaël Glucksmann à la Villette : un premier grand oral pour retrouver le moral",
+      "url": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/",
+      "summary": "En meeting à Paris ce dimanche, le candidat a rassemblé nombre de cadres socialistes. Il a annoncé vouloir instaurer la proportionnelle avant les législatives et a renvoyé dos à dos extrême droite et gauche radicale.",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
+      "published_at": "2026-12-06T19:19:11+00:00",
+      "source": "Libération",
       "category": "Sport",
-      "id": "ba5c6e3ededc"
+      "id": "2586f249a037"
     },
     {
-      "title": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
-      "url": "https://www.franceinfo.fr/sports/foot/robert-nouzaret-ancien-joueur-et-entraineur-de-foot-est-decede-a-l-age-de-83-ans_8317104.html#xtor=RSS-3-[lestitres]",
-      "summary": "L'ex-milieu de l'Olympique lyonnais a été un acteur du monde du football professionnel pendant plus de 50 ans.",
-      "image": "https://www.franceinfo.fr/pictures/8eyaB0SmiqW8VsNe9hFyL8keZw8/0x85:2911x1723/432x243/filters:format(jpg)/2026/12/06/6b155538cc198131225293.jpg",
-      "published_at": "2026-12-06T13:30:17+01:00",
-      "source": "France Info",
-      "category": "Sport",
-      "id": "7ff758e06f69"
+      "title": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+      "summary": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendrait officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf années à ce poste depuis 1996.",
+      "image": "https://img.lemde.fr/2026/12/02/120/0/5122/2561/644/322/60/0/de5477d_ftp-1-rqng9gissdz4-6442bb02a95346fd9b8e8d4cbe414132-0-69145321da3f4023a81864afc9181c4e.jpg",
+      "published_at": "2026-12-06T20:16:28+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "d24166422db1"
     },
     {
-      "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
-      "url": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
-      "summary": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.",
-      "image": "https://www.franceinfo.fr/pictures/83Ixxqxd1Or3pCPeRb1b9epDvpk/0x82:1182x747/432x243/filters:format(jpg)/2026/12/06/6b1553d42823b313585342.png",
-      "published_at": "2026-12-06T13:24:25+01:00",
-      "source": "France Info",
+      "title": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+      "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html",
+      "summary": "Le commandant en chef de l’armée ukrainienne a tenu dimanche une d’une conférence de presse. L’offensive russe dans l’est de l’Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs. Volodymyr Zelensky est arrivé dimanche au Royaume-Uni.",
+      "image": "https://img.lemde.fr/2026/12/06/88/0/6000/3000/644/322/60/0/4980a7b_ftp-1-myuaqenut5pm-985356c77f834294a4bf269383076699-0-4d24e0a5fb0a4a1d8c5e0f3ec91e145a.jpg",
+      "published_at": "2026-12-06T20:10:32+01:00",
+      "source": "Le Monde",
+      "category": "International",
+      "id": "eec7bb44bd70"
+    },
+    {
+      "title": "Mobilisation contre le Canon français à Vannes : au moins un manifestant a été blessé, contrairement aux annonces du préfet",
+      "url": "https://www.liberation.fr/checknews/mobilisation-contre-le-canon-francais-a-vannes-au-moins-un-manifestant-a-ete-blesse-contrairement-aux-annonces-du-prefet-20261206_SLAJAVTL2RA63AX37WRKIFJXU4/",
+      "summary": "La préfecture du Morbihan a assuré n’avoir connaissance d’aucun blessé parmi les opposants au banquet organisé samedi 5 décembre. Pourtant, «CheckNews» a reconstitué les circonstances dans lesquelles Azize, 44 ans, a eu le nez fracturé lors d’une charge policière.",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
+      "published_at": "2026-12-06T19:10:19+00:00",
+      "source": "Libération",
       "category": "Société",
-      "id": "1b3cda7315e0"
+      "id": "ced8e81c5fd5"
     },
     {
-      "title": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
-      "url": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
-      "summary": "Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon se sont imposées, dimanche, en Autriche, devant la Norvège et la Suède.",
-      "image": "https://img.lemde.fr/2026/12/06/476/0/5708/2854/644/322/60/0/d0f4102_ftp-1-lds6dctbzn2l-400b356e76d845a3801590cc5090f184-0-96417e1a91e344aba1eac6f5ef08b418.jpg",
-      "published_at": "2026-12-06T13:16:08+01:00",
-      "source": "Le Monde",
-      "category": "Tech",
-      "id": "ae46614299f7"
+      "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
+      "summary": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement climatique qu’à la défense des droits humains et du multilatéralisme.",
+      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/dc0e248_upload-1-6oyyppysqvd6-frame-807.jpg",
+      "published_at": "2026-12-06T20:00:05+01:00",
+      "source": "Le Monde Inter",
+      "category": "International",
+      "id": "13a39bf5608a"
     },
     {
-      "title": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
-      "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
-      "summary": "La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.",
-      "image": "https://www.franceinfo.fr/pictures/EyzOUPJomkSLdsN3L4fpeiCN5TY/0x151:4733x2814/432x243/filters:format(jpg)/2026/12/06/6b15481702c73253581704.jpg",
-      "published_at": "2026-12-06T13:07:41+01:00",
+      "title": "Mer Baltique : des avions de chasse polonais ont intercepté un avion de reconnaissance russe",
+      "url": "https://www.liberation.fr/international/europe/mer-baltique-des-avions-de-chasse-polonais-ont-intercepte-un-avion-de-reconnaissance-russe-20261206_GHILG6OKLNHBBONG7MOHEP6Q7M/",
+      "summary": "Le ministre polonais de la Défense a précisé ce dimanche 6 décembre que l’aéronef russe «n’avait pas violé l’espace aérien du pays, mais représentait une menace pour les autres avions».",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
+      "published_at": "2026-12-06T18:52:53+00:00",
+      "source": "Libération",
+      "category": "Politique",
+      "id": "33e3d4fb8054"
+    },
+    {
+      "title": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'offensive russe dans l'est de l'Ukraine connaît un sérieux ralentissement depuis plusieurs mois et les forces de Kiev sont même parvenues à reprendre du terrain dans certains secteurs.",
+      "image": "https://www.franceinfo.fr/pictures/3ZSkcXyWNt-STTDMAEyurzQob08/0x410:7872x4838/432x243/filters:format(jpg)/2026/12/06/6b15ae91de095253687789.jpg",
+      "published_at": "2026-12-06T19:52:44+01:00",
       "source": "France Info",
       "category": "International",
-      "id": "7a6bb44a82c6"
+      "id": "6dcbecfa7de0"
     },
     {
-      "title": "Mondiaux de natation : le relais français se pare de bronze sur 4x100 quatre nages",
-      "url": "https://www.liberation.fr/sports/mondiaux-de-natation-le-relais-francais-se-pare-de-bronze-sur-4x100-quatre-nages-20261206_ZQ654CCWCNHJPM4CMXKQ7OMYS4/",
-      "summary": "Emmené par Léon Marchand et Maxime Grousset, le relais tricolore termine à la 3e place de cette ultime épreuve de la compétition, dimanche 6 décembre. Et rapporte par la même occasion une 6e médaille à la France.",
+      "title": "« La FIFA n’existe pas pour servir son président », affirme Philippe Diallo, qui se pose comme l’anti-Infantino",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/06/la-fifa-n-existe-pas-pour-servir-son-president-affirme-philippe-diallo-qui-se-pose-comme-l-anti-infantino_6818854_3242.html",
+      "summary": "Lors du premier discours officiel de sa candidature, dimanche, à Belfast (Royaume-Uni), le Français a fustigé la pratique du pouvoir de l’actuel président de l’instance mondiale, auquel il ambitionne de succéder, en mars 2027.",
+      "image": "https://img.lemde.fr/2026/12/06/296/0/3555/1777/644/322/60/0/7794245_ftp-1-fssskbedi3up-15a058e1f4de438f8413fcaa5aeae81b-0-908030121fb94eee9e80c937679b07fd.jpg",
+      "published_at": "2026-12-06T19:47:25+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "454d885f3143"
+    },
+    {
+      "title": "A Paris, quarante ans après la mort de Malik Oussekine : «La répression aveugle, comme aujourd’hui, ça peut tuer»",
+      "url": "https://www.liberation.fr/societe/a-paris-quarante-ans-apres-la-mort-de-malik-oussekine-la-repression-aveugle-comme-aujourdhui-ca-peut-tuer-20261206_3GC6WGEAUNFOPDMHTQYCRJS74U/",
+      "summary": "Ce dimanche 6 décembre dans la capitale, proches, militants et anonymes ont rendu hommage à l’étudiant tué par des policiers en 1986. Le maire de la ville, Emmanuel Grégoire, a annoncé qu’une avenue du XIIe arrondissement porterait son nom.",
       "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-06T12:03:33+00:00",
+      "published_at": "2026-12-06T18:41:51+00:00",
       "source": "Libération",
       "category": "Sport",
-      "id": "5e20b7f6d40f"
+      "id": "d0dc842cff53"
     },
     {
-      "title": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
-      "summary": "L’avocate du député a rappelé que ce dernier n’est « ni impliqué dans ces faits, ni partie à la procédure pénale », après l’enquête du « Figaro » selon laquelle il aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, contrairement à ses affirmations.",
-      "image": "https://img.lemde.fr/2026/11/04/343/0/5991/2995/644/322/60/0/6cf8ee1_ftp-1-mw6plrx39uyo-afp-d6ej8t9.jpg",
-      "published_at": "2026-12-06T12:57:14+01:00",
+      "title": "Ce qu’il faut retenir de l’actualité du week-end des 5 et 6 décembre",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-decembre_6818853_4355770.html",
+      "summary": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
+      "image": "https://img.lemde.fr/2026/12/05/656/0/8000/4000/644/322/60/0/f7c83cb_upload-1-fs7j8f1iqtzy-jmug261205062.jpg",
+      "published_at": "2026-12-06T19:36:55+01:00",
       "source": "Le Monde",
       "category": "Politique",
-      "id": "78b70bfc2dd2"
+      "id": "e89aa888bc86"
     },
     {
-      "title": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Kasbarian et du député néo-calédonien Nicolas Metzdorf",
-      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
-      "summary": "Le chantre de la droite libérale et conservatrice a convaincu deux élus macronistes de le rejoindre. L’ancien ministre du Logement sous Emmanuel Macron l’a annoncé dans un entretien au «Figaro», Nicolas Metzdorf auprès du «JDD» ce dimanche 6 décembre.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-06T11:42:45+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "28e90747bcab"
-    },
-    {
-      "title": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
-      "summary": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS.",
-      "image": "https://img.lemde.fr/2026/12/01/337/0/6240/3120/644/322/60/0/711b417_ftp-1-sj3jni4dfarp-2026-12-01t132550z-268236242-rc28uoaerd0t-rtrmadp-3-congo-security.JPG",
-      "published_at": "2026-12-06T12:39:48+01:00",
+      "title": "Qualifications pour l’Euro 2028 : les Bleus de Zinédine Zidane dans le groupe de la Pologne ou de l’Irlande",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/06/qualifications-pour-l-euro-2028-les-bleus-de-zinedine-zidane-dans-le-groupe-de-la-pologne-ou-de-l-irlande_6818852_3242.html",
+      "summary": "En fonction de leur résultat face à l’Espagne, en quart de finale de la Ligue des nations, les Français affronteront la République tchèque, la Pologne et les îles Féroé, ou l’Irlande, la Macédoine du Nord et l’Arménie, après le tirage au sort effectué dimanche, à Belfast.",
+      "image": "https://img.lemde.fr/2026/11/15/500/0/6000/3000/644/322/60/0/6d2b662_ftp-1-lmwgo2ckq7ug-afp-d7jr34l.jpg",
+      "published_at": "2026-12-06T19:30:16+01:00",
       "source": "Le Monde",
-      "category": "Sport",
-      "id": "1a652d91f379"
-    },
-    {
-      "title": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
-      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html#xtor=RSS-3-[lestitres]",
-      "summary": "Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon ont rendu une copie parfaite pour mater la concurrence en Autriche, dimanche.",
-      "image": "https://www.franceinfo.fr/pictures/JYKRsF0s-vBA7cfQaII-5MXOUmA/0x0:3211x1806/432x243/filters:format(jpg)/2026/12/06/6b154473bc508547554603.jpg",
-      "published_at": "2026-12-06T12:39:19+01:00",
-      "source": "France Info",
-      "category": "Tech",
-      "id": "87b3ffb9ecf8"
-    },
-    {
-      "title": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
-      "url": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
-      "summary": "Certains animaux ne possèdent pas de systèmes nerveux. Trichoplax adhaerens, un petit animal marin est capable d’interagir finement avec son environnement sans avoir besoin de neurones. Mieux connaître Trichoplax pourrait nous permettre de comprendre les stratégies que les premiers animaux ont utilisées pour se déplacer et interagir avec leur environnement.",
-      "image": "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?w=1200",
-      "published_at": "2026-12-06T11:31:00+00:00",
-      "source": "Numerama",
       "category": "Économie",
-      "id": "3711e4a4cfc6"
+      "id": "3fb7a4649928"
     },
     {
-      "title": "En Egypte, les livreuses à scooter, reflet de la précarisation croissante de la société",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-egypte-les-livreuses-a-scooter-reflet-de-la-precarisation-croissante-de-la-societe_6818804_3212.html",
-      "summary": "Exclusivement masculin à l’origine, le métier de livreur à deux-roues commence à se féminiser à cause de la crise économique. Au Caire, des femmes, souvent seules à subvenir aux besoins de leur famille, rejoignent les plateformes de livraison, sans véritable protection sociale ni garantie de revenus.",
-      "image": "https://img.lemde.fr/2026/12/04/591/0/3579/1789/644/322/60/0/fd3acb5_upload-1-q80nzufqq3se-dsc-6001-copy.jpg",
-      "published_at": "2026-12-06T12:30:08+01:00",
-      "source": "Le Monde Inter",
-      "category": "Culture",
-      "id": "eb4adab26cae"
-    },
-    {
-      "title": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
-      "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
-      "summary": "La municipalité fait cette annonce alors qu'elle commémore, dans une cérémonie dimanche, la mort de ce jeune étudiant français d'origine algérienne battu à mort par la police en marge de manifestations.",
-      "image": "https://www.franceinfo.fr/pictures/ddu1HjySAo4KL97y7huOx_zHAe4/0x379:3637x2425/432x243/filters:format(jpg)/2026/12/06/6b15334b72e83625817336.jpg",
-      "published_at": "2026-12-06T12:27:42+01:00",
+      "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campage, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour croire à une embellie dans les sondages.",
+      "image": "https://www.franceinfo.fr/pictures/T-QYyaGzsxBv9ao-IAj594Jmj0U/0x0:2726x1533/432x243/filters:format(jpg)/2026/12/06/6b158dfccea93068491863.jpg",
+      "published_at": "2026-12-06T19:26:05+01:00",
       "source": "France Info",
-      "category": "Société",
-      "id": "0f70bb96faa1"
-    },
-    {
-      "title": "Aux Trans Musicales 2026, politique partout, musique itou mais avenir incertain",
-      "url": "https://www.liberation.fr/culture/musique/aux-trans-musicales-2026-politique-partout-musique-itou-mais-avenir-incertain-20261206_S25MEARI3ZHIDNXDFMBQO5TJRA/",
-      "summary": "La 48e édition du festival rennais, qui s’achève ce 6 décembre, a rassemblé du public lors de concerts parfois marqués par des accents militants. Artistes et organisateurs s’interrogent sur leur avenir, à l’aune de la présidentielle de 2027.",
-      "image": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=1200",
-      "published_at": "2026-12-06T11:02:00+00:00",
-      "source": "Libération",
-      "category": "Culture",
-      "id": "0081828aed46"
-    },
-    {
-      "title": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html",
-      "summary": "La monnaie unique de la zone euro n’est pas neutre, mais parler de ce problème est tabou dans le débat public, accuse l’économiste Michaël Lainé, dans une tribune au « Monde ». Pour lui, l’architecture monétaire européenne asphyxie nos finances publiques et nuit à notre compétitivité.",
-      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/48f8e23_upload-1-cupttdbvkahu-frame-842.jpg",
-      "published_at": "2026-12-06T12:00:10+01:00",
-      "source": "Le Monde Inter",
-      "category": "Économie",
-      "id": "5be928994b14"
-    },
-    {
-      "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
-      "summary": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets environnementaux, sociétaux ou économiques.",
-      "image": "https://img.lemde.fr/2026/10/13/2421/0/5464/2732/644/322/60/0/e0e5175_upload-1-7qnk5cz5cu47-kzihnioglu-pol-jancovici-12102026-19.JPG",
-      "published_at": "2026-12-06T12:00:06+01:00",
-      "source": "Le Monde",
       "category": "Politique",
-      "id": "a34b1359b4dd"
+      "id": "580da52c7e7f"
     },
     {
-      "title": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
-      "url": "https://www.liberation.fr/politique/elections/presidentielle-187-parlementaires-de-la-droite-et-du-centre-demandent-un-debat-entre-philippe-attal-lisnard-et-retailleau-20261206_H3A6KBVPM5HZ3MRCFBBJQNVNCM/",
-      "summary": "Dans une tribune mise en ligne samedi 5 décembre sur «la Tribune Dimanche», des députés, sénateurs et eurodéputés demandent aux quatre prétendants de prendre part à «un grand moment d’échange démocratique» pour exposer clairement leurs projets.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-06T10:48:02+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "a57f4b452ba4"
-    },
-    {
-      "title": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
-      "url": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
-      "summary": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
-      "image": "https://www.franceinfo.fr/pictures/vAG80V9RDHZknBbZWszQxEoFrkk/432x243/filters:format(jpg)/2026/12/03/6b118ecdc3642403238506.jpg",
-      "published_at": "2026-12-06T11:45:31+01:00",
-      "source": "France Info",
-      "category": "Économie",
-      "id": "164864a21781"
-    },
-    {
-      "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
-      "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-[lestitres]",
-      "summary": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
-      "image": "https://www.franceinfo.fr/pictures/x6gu5CnBgXpykYFzoPRTW-6yGrI/0x248:5472x3326/432x243/filters:format(jpg)/2026/12/06/6b153a54d4eb5618411689.jpg",
-      "published_at": "2026-12-06T11:42:03+01:00",
+      "title": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
+      "url": "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html#xtor=RSS-3-[lestitres]",
+      "summary": "Les Houtis du Yémen ont revendiqué cette frappe dimanche dont ils avaient menacé le royaume la veille, en riposte à des bombardements saoudiens.",
+      "image": "https://www.franceinfo.fr/pictures/HIvisGp7I5fVGOyBTbuytx2a5Mw/0x208:4052x2488/432x243/filters:format(jpg)/2026/12/06/6b15a867c346a554426348.jpg",
+      "published_at": "2026-12-06T19:25:08+01:00",
       "source": "France Info",
       "category": "Sport",
-      "id": "a8e63c933987"
+      "id": "72a449b69fe5"
     },
     {
-      "title": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
-      "url": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
-      "summary": "La candidate du RN soupèse le risque que cette démarche, suite à sa condamnation dans l’affaire des assistants parlementaires européens, ne s’oppose à sa candidature présidentielle.",
+      "title": "Affaire des ports africains : Vincent Bolloré et son «pacte de corruption» enfin en procès",
+      "url": "https://www.liberation.fr/societe/police-justice/affaire-des-ports-africains-vincent-bollore-et-son-pacte-de-corruption-enfin-en-proces-20261206_7HRNGSN4N5B6ZNBX4G6CN5ASQM/",
+      "summary": "Le milliardaire d’extrême droite comparaît à partir de ce lundi à Paris pour corruption au Togo et abus de confiance en Guinée, après avoir tout tenté pour repousser l’audience. Son groupe est accusé d’avoir financé des campagnes présidentielles contre la prolongation de concessions portuaires.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-06T10:41:05+00:00",
+      "published_at": "2026-12-06T18:17:28+00:00",
       "source": "Libération",
       "category": "Politique",
-      "id": "10335e4a95af"
+      "id": "13099b3d6ce6"
     },
     {
-      "title": "Israël annonce avoir tué, entre autres, Nafaz Sabih, le chef militaire du Hamas",
-      "url": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/",
-      "summary": "Selon Benyamin Nétanyahou et son ministre de la Défense, il s’agit du cinquième chef militaire du Hamas à périr dans des frappes israéliennes depuis l’attaque du 7 Octobre. La frappe, dans la nuit de samedi à dimanche, a fait 5 morts.",
+      "title": "Projet d’incinérateur près de Paris : les habitants de Vitry très mobilisés pour voter ce dimanche",
+      "url": "https://www.liberation.fr/environnement/pollution/projet-dincinerateur-pres-de-paris-les-habitants-de-vitry-tres-mobilises-pour-voter-ce-dimanche-20261206_A56JGXZQFJBPLBR446KRSXK6DA/",
+      "summary": "La consultation porte sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé. Les résultats sont annoncés entre 22 heures et minuit.",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
+      "published_at": "2026-12-06T18:12:54+00:00",
+      "source": "Libération",
+      "category": "Sport",
+      "id": "793734244c6e"
+    },
+    {
+      "title": "Présidentielle : Fabien Roussel maintient sa candidature et attaque le RN qui «vote comme le Medef»",
+      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-roussel-maintient-sa-candidature-et-attaque-le-rn-qui-vote-comme-le-medef-20261206_ZSSWU3IFSFBPNJ7ZCVITYJGO2M/",
+      "summary": "Pour son premier meeting de campagne, ce dimanche 6 décembre, Fabien Roussel a choisi la commune d’Avion, dans le bassin minier du Pas-de-Calais, qui vote massivement Rassemblement national, pour dénoncer l’imposture du parti d’extrême droite envers «le peuple».",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-06T10:34:16+00:00",
+      "published_at": "2026-12-06T18:11:57+00:00",
       "source": "Libération",
       "category": "Politique",
-      "id": "c97e21580584"
-    },
-    {
-      "title": "L'acteur John Leguizamo, métamorphosé dans \"L'Odyssée\", rêve d'une première nomination aux Oscars",
-      "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-john-leguizamo-metamorphose-dans-l-odyssee-reve-d-une-premiere-nomination-aux-oscars_8316975.html#xtor=RSS-3-[lestitres]",
-      "summary": "Avec plus de 100 films à son actif, l'acteur américano-colombien de 66 ans est une star confirmée d'Hollywood.",
-      "image": "https://www.franceinfo.fr/pictures/ud5O43yHaYY8690QpW_pSyEm-II/0x0:8640x4860/432x243/filters:format(jpg)/2026/12/06/6b1539c862ce9625240355.jpg",
-      "published_at": "2026-12-06T11:34:02+01:00",
-      "source": "France Info",
-      "category": "Culture",
-      "id": "ee3a25ee727b"
-    },
-    {
-      "title": "\"Je n'ai jamais vécu ça avant\" : la fièvre des fléchettes gagne la France",
-      "url": "https://www.franceinfo.fr/sports/sport-et-loisirs/je-n-ai-jamais-vecu-ca-avant-la-fievre-des-flechettes-gagne-la-france_8316171.html#xtor=RSS-3-[lestitres]",
-      "summary": "Longtemps considérée comme un \"sport de bistrot\", la discipline change d'image et attire désormais un public toujours plus large, notamment grâce aux grandes compétitions internationales.",
-      "image": "https://www.franceinfo.fr/pictures/z55z1pF0i4BQl7Xu1gxSFRnDm_k/0x93:1800x1106/432x243/filters:format(jpg)/2026/12/05/6b140a4c58059677791379.jpg",
-      "published_at": "2026-12-06T11:27:43+01:00",
-      "source": "France Info",
-      "category": "Politique",
-      "id": "8e95937e0833"
+      "id": "43a904e6fcf6"
     }
   ]
 }
