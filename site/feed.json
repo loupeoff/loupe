@@ -1,16 +1,156 @@
 {
-  "generated_at": "2026-12-17T23:30:00.823069+00:00",
+  "generated_at": "2026-12-18T05:00:10.529684+00:00",
   "article_count": 30,
   "articles": [
+    {
+      "title": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
+      "summary": "A quatre mois de l’élection présidentielle, « Le Monde », en collaboration avec Verian, publie un baromètre sur l’image du Rassemblement national dans l’opinion publique. Une étude qui se renouvelle tous les ans depuis quarante ans, qui permet d’illustrer l’évolution de l’image du parti d’extrême droite.",
+      "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/801d3a9_upload-1-aftz9yhdqe1t-cbi1363182.jpg",
+      "published_at": "2026-12-18T05:51:20+01:00",
+      "source": "Le Monde Politique",
+      "category": "Politique",
+      "id": "96d120ca9cea"
+    },
+    {
+      "title": "A quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+      "url": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le candidat Nouvelle Energie propose de mettre fin à ces administrations chargées de déployer la politique de santé dans les territoires pour transférer leurs missions aux préfets et aux élus locaux.",
+      "image": "https://www.franceinfo.fr/pictures/TUHjJBJrgWmmNEpJpNVN84_5LCI/0x0:5021x2824/432x243/filters:format(jpg)/2026/12/16/6b22c9cfbf96a194640417.jpg",
+      "published_at": "2026-12-18T05:49:28+01:00",
+      "source": "France Info",
+      "category": "Société",
+      "id": "a789e0e4ee96"
+    },
+    {
+      "title": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html",
+      "summary": "Le géant de l’e-commerce prévoit d’étendre la livraison de produits frais à d’autres grandes villes françaises dès l’an prochain.",
+      "image": "https://img.lemde.fr/2026/12/18/0/0/2292/1146/644/322/60/0/502b0e2_upload-1-kz10b9eq2bxt-afp-20261009-d2qv49e-v1-highres-franceeconomyretail.jpg",
+      "published_at": "2026-12-18T05:39:38+01:00",
+      "source": "Le Monde",
+      "category": "Sport",
+      "id": "1da6def90419"
+    },
+    {
+      "title": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et impose plus de transparence",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
+      "summary": "Alors que la future majorité démocrate promet de redoubler d’efforts dans ce dossier, le Sénat et la Chambre, par deux votes bipartisans quasi unanimes, ont donné force de loi à un texte visant à surmonter les entraves posées par le ministère de la justice à la publication intégrale des archives du prédateur sexuel.",
+      "image": "https://img.lemde.fr/2026/12/15/500/0/6000/3000/644/322/60/0/6bbb9ce_ftp-1-vqmnrg5hskqg-2026-12-15t230339z-1506659410-rc2m8pavdp3z-rtrmadp-3-g20-summit.JPG",
+      "published_at": "2026-12-18T05:30:36+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "cf449ecdba6e"
+    },
+    {
+      "title": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html",
+      "summary": "Une cérémonie aux Invalides avec 200 jeunes a salué la survivante de la Shoah au sourire lumineux et au langage cru, morte le 9 décembre dans sa cent-deuxième année, après un inlassable travail de mémoire.",
+      "image": "https://img.lemde.fr/2026/12/17/500/0/3000/1500/644/322/60/0/6c901cc_upload-1-gaa4hssumybh-asurp-hommagekolinka-207279.jpg",
+      "published_at": "2026-12-18T05:30:16+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "78dc27cd9c25"
+    },
+    {
+      "title": "Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html",
+      "summary": "Les conseils de Vincent Bolloré et de deux de ses ex-subordonnés ont estimé qu’« il n’y a pas dans ce dossier de faisceaux d’indices graves et concordants », jeudi 17 décembre, au dernier jour du procès à Paris de l’homme d’affaires, jugé notamment pour « corruption d’agent public étranger » au Togo.",
+      "image": "https://img.lemde.fr/2026/12/17/314/0/6000/3000/644/322/60/0/2772c05_ftp-1-zggxenfok4v5-2026-12-17t144725z-218174190-rc2p9pabq74b-rtrmadp-3-bollore-france.JPG",
+      "published_at": "2026-12-18T05:30:14+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "22083ea5bceb"
+    },
+    {
+      "title": "Aux Etats-Unis, le marché immobilier s’effondre, lourdement pénalisé par le coût élevé des crédits",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html",
+      "summary": "Les ventes de logements anciens ont chuté de 15 % en un an et la construction de logements neufs est au plus bas, alors que le taux d’emprunt sur 30 ans a dépassé 7 % en décembre pour le troisième mois d’affilée.",
+      "image": "https://img.lemde.fr/2026/12/17/408/0/4897/2448/644/322/60/0/7858c2f_ftp-1-q1q3vebgvdib-2026-12-17t165644z-678886542-rc2gmdao3dw9-rtrmadp-3-usa-chemicals-housing.JPG",
+      "published_at": "2026-12-18T05:30:10+01:00",
+      "source": "Le Monde",
+      "category": "Économie",
+      "id": "dd79fed50065"
+    },
+    {
+      "title": "Le maire communiste de Noisy-le-Sec en garde à vue pour « apologie du terrorisme »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html",
+      "summary": "Olivier Sarrabeyrouse a été placé en garde à vue, jeudi 17 décembre, en raison de l’apposition d’une plaque temporaire en faveur du militant propalestinien Georges Ibrahim Abdallah, à l’occasion de la « Semaine des indépendances », en 2025. A sa sortie, l’élu a reçu le soutien d’élus du département et représentants syndicaux.",
+      "image": "https://img.lemde.fr/2026/12/17/0/0/7547/3773/644/322/60/0/000655f_upload-1-26ozswcqpb2k-afp-20250814-69k74eu-v1-highres-francepoliticscinema.jpg",
+      "published_at": "2026-12-18T05:00:13+01:00",
+      "source": "Le Monde",
+      "category": "Sport",
+      "id": "32f298c98388"
+    },
+    {
+      "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
+      "summary": "La commission royale fédérale appelle par ailleurs à renforcer la sécurité des institutions juives australiennes et alerte sur la menace persistante visant la population juive.",
+      "image": "https://img.lemde.fr/2026/12/14/589/0/4500/2250/644/322/60/0/7851426_ftp-1-kdqk88grs30q-afp-e2eq6cr.jpg",
+      "published_at": "2026-12-18T03:38:23+01:00",
+      "source": "Le Monde",
+      "category": "Sport",
+      "id": "f1a607326df1"
+    },
+    {
+      "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+      "summary": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
+      "image": "https://img.lemde.fr/2026/12/11/157/0/1887/943/644/322/60/0/5d1e3e7_ftp-1-oglx3ltjl5ft-2026-12-11t010829z-2089768716-rc21roajolew-rtrmadp-3-anthropic-safety.JPG",
+      "published_at": "2026-12-18T03:14:16+01:00",
+      "source": "Le Monde",
+      "category": "Tech",
+      "id": "43cafd2c86c7"
+    },
+    {
+      "title": "Au Québec, le projet d’une troisième semaine de vacances par an fait des vagues",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/au-quebec-le-projet-d-une-troisieme-semaine-de-vacances-par-an-fait-des-vagues_6822688_3210.html",
+      "summary": "La province canadienne envisage de rendre obligatoire une troisième semaine de congés payés pour les salariés qui, jusqu’ici, n’est obtenue qu’après trois ans d’ancienneté. Mais la réforme se heurte aux réticences du patronat, inquiet de son coût.",
+      "image": "https://img.lemde.fr/2025/08/16/661/0/7933/3966/644/322/60/0/7571040_ftp-import-images-1-s1wvmad5mrcc-5645141-01-06.jpg",
+      "published_at": "2026-12-18T03:00:11+01:00",
+      "source": "Le Monde Inter",
+      "category": "International",
+      "id": "f01fff07a33e"
+    },
+    {
+      "title": "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de seize lycées parisiens",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html",
+      "summary": "La décision de la Préfecture de police sera bien en vigueur vendredi, le ministère de l’intérieur ayant fait valoir la « radicalisation » du mouvement lycéen et la poursuite des blocages, constitutifs selon lui de « troubles à l’ordre public ».",
+      "image": "https://img.lemde.fr/2026/12/02/512/0/3071/1535/644/322/60/0/b6bb6a7_upload-1-pfjut2gxllyl-004-5h9a1883-millerand.jpg",
+      "published_at": "2026-12-18T00:12:42+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "e59c7b830ecb"
+    },
+    {
+      "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-[lestitres]",
+      "summary": "A l'attention des usagers exaspérés par ce nouvel incident, le PDG de la SNCF s'est dit \"extrêmement désolé de tout ce qui se passe sur cette ligne qui cumule les problèmes depuis des années\".",
+      "image": "https://www.franceinfo.fr/pictures/iwAr3q5kRIvquLmU0J3NHF6BR1o/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b2468cae0381197476593.jpg",
+      "published_at": "2026-12-17T23:58:45+01:00",
+      "source": "France Info",
+      "category": "Société",
+      "id": "c7ed4a143758"
+    },
     {
       "title": "Le Congrès américain interdit l’importation de voitures chinoises",
       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
       "summary": "Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis",
       "image": "https://img.lemde.fr/2026/12/03/307/0/5683/2841/644/322/60/0/d7c5514_ftp-1-qr81ymxd3f2p-afp-d9ca93u.jpg",
-      "published_at": "2026-12-17T23:50:15+01:00",
-      "source": "Le Monde Inter",
+      "published_at": "2026-12-17T23:50:13+01:00",
+      "source": "Le Monde",
       "category": "International",
       "id": "ab6976f43b81"
+    },
+    {
+      "title": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
+      "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html#xtor=RSS-3-[lestitres]",
+      "summary": "Lors de cet appel téléphonique, le dirigeant israélien \"a dit souhaiter poursuivre le développement des relations entre Israël et l'Ukraine et promouvoir la coopération entre les deux pays\", selon un communiqué de son cabinet.",
+      "image": "https://www.franceinfo.fr/pictures/1TrpiTcqJ52_gI0Iw5Jh1Olj200/0x62:1200x737/432x243/filters:format(jpg)/2026/12/17/6b24656ac16eb850677250.jpg",
+      "published_at": "2026-12-17T23:44:12+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "5655fd620b66"
     },
     {
       "title": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
@@ -23,6 +163,26 @@
       "id": "584b995e2bb7"
     },
     {
+      "title": "La galaxie George Lucas à retrouver dans un musée",
+      "url": "https://www.franceinfo.fr/culture/cinema/star-wars/la-galaxie-george-lucas-a-retrouver-dans-un-musee_8334177.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le musée de George Lucas a ouvert à Los Angeles, aux États-Unis. Dans celui-ci, le réalisateur dévoile des objets en lien avec la saga \"Star Wars\", mais pas seulement.",
+      "image": "https://www.franceinfo.fr/pictures/Rz4wYIZKK08_juHBjzwwzK7NfkY/0x0:1527x858/432x243/filters:format(jpg)/2026/12/17/6b245371296ce372080604.jpg",
+      "published_at": "2026-12-17T22:28:21+01:00",
+      "source": "France Info",
+      "category": "Culture",
+      "id": "5d180bf2ab55"
+    },
+    {
+      "title": "En cavale depuis 14 ans, un homme condamné pour un double viol a été retrouvé dans un petit village des Pyrénées-Orientales",
+      "url": "https://www.franceinfo.fr/faits-divers/en-cavale-depuis-14-ans-un-homme-condamne-pour-un-double-viol-a-ete-retrouve-dans-un-petit-village-des-pyrenees-orientales_8334141.html#xtor=RSS-3-[lestitres]",
+      "summary": "Il était l'un des fugitifs les plus recherchés d'Europe : Yann Bride, condamné en son absence à 15 ans de réclusion criminelle pour viol sur mineure, a été retrouvé un petit village des Pyrénées-Orientales. Un simple signalement a finalement mis fin à sa cavale. Comment a-t-il pu échapper pendant 14 ans à la justice ?",
+      "image": "https://www.franceinfo.fr/pictures/ZTp3I0qe-dviqDmJCXyd2p7OXzg/0x61:1406x852/432x243/filters:format(jpg)/2026/12/17/6b24438a48343163847224.png",
+      "published_at": "2026-12-17T22:24:17+01:00",
+      "source": "France Info",
+      "category": "Économie",
+      "id": "19e90ba38a6f"
+    },
+    {
       "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
       "url": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
       "summary": "Le chef d’état-major cubain, Roberto Legra Sotolongo, a fait état, devant le Parlement de l’île, d’« un niveau accru d’activités de reconnaissance de toutes sortes contre Cuba » par les Etats-Unis depuis février 2026, en particulier à l’aide de drones et d’avions espions.",
@@ -33,7 +193,7 @@
       "id": "1fe20f4c1b89"
     },
     {
-      "title": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
+      "title": "Présidentielle 2027 : les anciens insoumis de l’Après appellent à voter Mélenchon",
       "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
       "summary": "Le mouvement des «purgés» de LFI en 2024 a voté à 67 % en faveur d’un soutien au leader insoumis. Les ex-députés avaient essayé fin novembre de proposer une coalition avec leur ancien parti, sans succès.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
@@ -41,6 +201,16 @@
       "source": "Libération",
       "category": "Politique",
       "id": "ecd2d4bbf845"
+    },
+    {
+      "title": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
+      "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+      "summary": "\"La famille de Serge Moati annonce son décès ce matin à l'hôpital Ambroise-Paré des suites d'un infarctus\", ont déclaré ses proches dans un communiqué transmis à l'AFP.",
+      "image": "https://www.franceinfo.fr/pictures/297vf3w-sTlIikWwEE-Gtc569Ng/0x0:6446x3625/432x243/filters:format(jpg)/2026/12/17/6b241013dbce3252066379.jpg",
+      "published_at": "2026-12-17T21:59:33+01:00",
+      "source": "France Info",
+      "category": "Société",
+      "id": "fbbff190ecd3"
     },
     {
       "title": "Malgré une décision de justice défavorable, le maire RN de Vierzon maintient sa crèche de Noël",
@@ -51,6 +221,16 @@
       "source": "Libération",
       "category": "Politique",
       "id": "781cd199e9cb"
+    },
+    {
+      "title": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+      "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\".",
+      "image": "https://www.franceinfo.fr/pictures/rsvHDHtRyhN6LIPZvO4R394hCyE/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/16/6b22b9abef648735879235.jpg",
+      "published_at": "2026-12-17T21:50:53+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "c6a348122589"
     },
     {
       "title": "Mobilisation du 19 décembre : manifs dans 70 villes, 1 500 actions, dispositif policier massif… A quoi s’attendre samedi",
@@ -71,6 +251,26 @@
       "source": "Libération",
       "category": "Politique",
       "id": "158ec556ae04"
+    },
+    {
+      "title": "Qu'est-ce que \"le répertoire de l'influence étrangère\", cette liste qui vaut à la Russe Xenia Fedorova d'être visée par une enquête pour ne pas s'y être inscrite ?",
+      "url": "https://www.franceinfo.fr/monde/russie/qu-est-ce-que-le-repertoire-de-l-influence-etrangere-cette-liste-qui-vaut-a-la-russe-xenia-fedorova-d-etre-visee-par-une-enquete-pour-ne-pas-s-y-etre-inscrite_8334042.html#xtor=RSS-3-[lestitres]",
+      "summary": "Créé en 2024, il ne compte que 15 noms pour l'instant. Publié sur Internet, il peut être consulté par tout le monde et rassemble des personnes ou des entreprises qui essaient d'influencer la vie publique en France dans l'intérêt d'un pays ou d'une entreprise étrangère.",
+      "image": "https://www.franceinfo.fr/pictures/wrrn13cqsW1CplBPPxD_3EpCPjo/0x315:6048x3717/432x243/filters:format(jpg)/2026/12/17/6b24443055ddd490837819.jpg",
+      "published_at": "2026-12-17T21:34:24+01:00",
+      "source": "France Info",
+      "category": "Tech",
+      "id": "256b080e2096"
+    },
+    {
+      "title": "Le Conseil constitutionnel valide la loi instaurant une présomption d'usage légal des armes par les forces de l'ordre",
+      "url": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]",
+      "summary": "Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par des parlementaires de gauche. Les Sages l'ont validé en émettant deux réserves.",
+      "image": "https://www.franceinfo.fr/pictures/z6VZlVDE41MUUY6jfPYqH38VQYM/0x77:1024x653/432x243/filters:format(jpg)/2026/12/17/6b2444f06a9b0630067533.jpg",
+      "published_at": "2026-12-17T21:25:19+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "dcc9f5996f60"
     },
     {
       "title": "«Ça coupe à tout va» : dans les Côtes-d’Armor, des voix s’élèvent contre la future quatre voies",
@@ -98,209 +298,9 @@
       "summary": "Trois enquêtes ont été ordonnées, selon le ministère des transports, pour connaître les raisons du déraillement d’une rame d’essai sur la ligne Paris-Toulouse, le 10 décembre. « Je ne dispose pas à ce jour des conclusions », a affirmé le PDG de la SNCF, Jean Castex.",
       "image": "https://img.lemde.fr/2026/12/17/249/0/5681/2840/644/322/60/0/999f52d_upload-1-tfz2tknutwn5-afp-20260407-a6xl9qh-v1-highres-francetransporttrainaccident.jpg",
       "published_at": "2026-12-17T20:51:44+01:00",
-      "source": "Le Monde",
+      "source": "Le Monde Politique",
       "category": "Sport",
       "id": "3f428e0e8374"
-    },
-    {
-      "title": "Procès : selon la défense de Vincent Bolloré, une procédure «farce» et d’un «vide sidéral»",
-      "url": "https://www.liberation.fr/societe/police-justice/pour-la-defense-de-vincent-bollore-une-procedure-farce-et-dun-vide-sideral-20261217_YGBPTKYIRNAYVKGRHNUXESXIX4/",
-      "summary": "Après les sévères réquisitions du parquet, les avocats du milliardaire breton ont plaidé la relaxe, faute de preuve de son implication directe dans les faits reprochés.",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
-      "published_at": "2026-12-17T19:49:11+00:00",
-      "source": "Libération",
-      "category": "Société",
-      "id": "3edc2cba8016"
-    },
-    {
-      "title": "Du canal Saint-Martin aux cuisines de l’Elysée, le parcours pas banal du jeune «Hamza la douane»",
-      "url": "https://www.liberation.fr/politique/du-canal-saint-martin-aux-cuisines-de-lelysee-le-parcours-pas-banal-du-jeune-hamza-la-douane-20261217_I7BP47T7WREP5HR7PR7ENFDFZA/",
-      "summary": "Le jeune garçon qui s’est fait connaître du grand public cet été par ses frasques aux abords de la zone de baignade autorisée à Paris était l’invité de BFM TV ce jeudi 17 décembre pour raconter sa rencontre fortuite avec le couple présidentiel sur les Champs-Elysées.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T19:48:03+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "106b6716d9e5"
-    },
-    {
-      "title": "EN DIRECT, présidentielle 2027 : le point sur l’actualité politique en fin de journée",
-      "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
-      "summary": "Jeudi soir, Jean-Luc Mélenchon tiendra un meeting à la Guadeloupe, à partir de 19 heures (heure locale, minuit à Paris), dans le cadre de son déplacement de campagne dans les Antilles.",
-      "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/f242de1_upload-1-5k25vhvaxb37-cbi1363162.jpg",
-      "published_at": "2026-12-17T20:42:01+01:00",
-      "source": "Le Monde Politique",
-      "category": "Politique",
-      "id": "94f55ae5ba67"
-    },
-    {
-      "title": "Royaume-Uni : le « plan à dix ans » d’Andy Burnham, entre choc constitutionnel et amélioration de la vie quotidienne",
-      "url": "https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html",
-      "summary": "Le premier ministre britannique a présenté jeudi son programme décennal pour « redresser la Grande-Bretagne », qui passerait aussi bien par une suppression de la Chambre des lords que par des investissements publics massifs. Mais la faisabilité de son plan, dans un contexte économique dégradé, est déjà mise en doute.",
-      "image": "https://img.lemde.fr/2026/12/17/107/0/4388/2194/644/322/60/0/0c4907c_ftp-1-65hclbwh1vtp-afp-e2t39h3.jpg",
-      "published_at": "2026-12-17T20:40:40+01:00",
-      "source": "Le Monde",
-      "category": "Politique",
-      "id": "c4ec076b08c0"
-    },
-    {
-      "title": "Au label Celluloid, un goût du risque en héritage",
-      "url": "https://www.liberation.fr/culture/musique/au-label-celluloid-un-gout-du-risque-en-heritage-20261217_MY4GRE7LNNBTXJJ5IY4FXYL4SY/",
-      "summary": "Près de cinquante ans après la création de cette maison de disques mythique, Adam Karakos reprend le flambeau familial avec deux albums signés Honk Gong et Orphée, renouant avec l’esprit défricheur de son père.",
-      "image": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=1200",
-      "published_at": "2026-12-17T19:20:00+00:00",
-      "source": "Libération",
-      "category": "Culture",
-      "id": "978eb2e1098c"
-    },
-    {
-      "title": "Hommage à Ginette Kolinka : plutôt que de s’effacer, le RN a préféré profaner",
-      "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-plutot-que-de-seffacer-le-rn-a-prefere-profaner-20261217_HSDHWVJS7RGEBPNDLH2ZO4XCEA/",
-      "summary": "La famille de la survivante de la Shoah s’est opposée à la présence du parti d’extrême droite lors de la cérémonie en son honneur qui s’est tenue aux Invalides à Paris, ce jeudi 17 décembre. La formation de Marine Le Pen n’en a eu cure.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T19:16:49+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "533e4d317d63"
-    },
-    {
-      "title": "A Florange, Raphaël Glucksmann envoie une carte postale à François Hollande et défend la réindustrialisation",
-      "url": "https://www.liberation.fr/politique/a-florange-raphael-glucksmann-envoie-une-carte-postale-a-francois-hollande-et-defend-la-reindustrialisation-20261217_WX2AKAR2DRF6BIVO7L3DQUC6JM/",
-      "summary": "Le candidat du PS et de Place publique s’est rendu, jeudi 17 décembre, en Moselle, devant les usines métallurgiques, symbole de la campagne de l’ancien président en 2012.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T19:15:04+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "95b6af51a53a"
-    },
-    {
-      "title": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html",
-      "summary": "Dans un arrêt de 210 pages, la cour d’appel de Paris a aussi assuré, jeudi, que le parti centriste, présidé par l’ancien premier ministre d’Emmanuel Macron, n’avait pas mis en place un « système » de détournement de fonds.",
-      "image": "https://img.lemde.fr/2026/12/17/195/0/5201/2600/644/322/60/0/e414d7c_ftp-1-5ehv4xw6gq4n-afp-e2tq4qm.jpg",
-      "published_at": "2026-12-17T20:11:08+01:00",
-      "source": "Le Monde Politique",
-      "category": "Politique",
-      "id": "b1aaccfcf696"
-    },
-    {
-      "title": "Le maire de Noisy-le-Sec, Olivier Sarrabeyrouse, en garde à vue à Bobigny pour apologie du terrorisme",
-      "url": "https://www.liberation.fr/societe/police-justice/le-maire-de-noisy-le-sec-olivier-sarrabeyrouse-en-garde-a-vue-a-bobigny-pour-apologie-du-terrorisme-20261217_PZKO54IZ4NECNMYSJSSET6NS4Y/",
-      "summary": "L’élu du PCF a été entendu ce jeudi pour un hommage à Georges Ibrahim Abdallah, une plaque sur la voie publique au nom du militant libanais pro palestinien condamné pour complicité dans les assassinats en 1982 de deux diplomates.",
-      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-17T18:59:44+00:00",
-      "source": "Libération",
-      "category": "Sport",
-      "id": "46c5d871b667"
-    },
-    {
-      "title": "Mort du journaliste Serge Moati, fini de riposter",
-      "url": "https://www.liberation.fr/economie/medias/le-documentariste-et-journaliste-serge-moati-est-mort-a-80-ans-20261217_ESTYN46E2FEL5MHXPURQ23I6NE/",
-      "summary": "Documentariste, écrivain, figure de la télévision, le natif de Tunis était un observateur passionné et avisé de la politique, qu’il décortiqua longtemps dans son émission de débats, «Ripostes» sur France 5. Il est mort jeudi 17 décembre, à 80 ans.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T18:54:44+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "028a86f4e0a9"
-    },
-    {
-      "title": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
-      "url": "https://www.lemonde.fr/international/video/2026/12/17/affaire-epstein-la-chambre-des-representants-s-est-opposee-au-veto-de-donald-trump_6822613_3210.html",
-      "summary": "Le Sénat doit désormais voter pour l’annulation de ce veto, à la majorité des deux tiers, pour la valider, et alors donner automatiquement force de loi au texte.",
-      "image": "https://img.lemde.fr/2026/12/17/541/0/6500/3250/644/322/60/0/e29d2fd_ftp-1-egwhguo8lowv-2026-12-17t162557z-1813692410-rc2q9pau432v-rtrmadp-3-usa-trump-epstein.JPG",
-      "published_at": "2026-12-17T19:50:38+01:00",
-      "source": "Le Monde Inter",
-      "category": "Politique",
-      "id": "9731d4600c61"
-    },
-    {
-      "title": "A l’hommage à Ginette Kolinka, les jeunes ouvrent la voie vers la mémoire : «Quand on entend des témoins, on devient témoin»",
-      "url": "https://www.liberation.fr/societe/education/a-lhommage-a-ginette-kolinka-les-jeunes-ouvrent-la-voie-vers-la-memoire-quand-on-entend-des-temoins-on-devient-temoin-20261217_KY5JU4VYLFD4BLYLLKOFKAYN44/",
-      "summary": "Malgré la polémique autour de la présence du Rassemblement national aux Invalides, la cérémonie en l’honneur de la rescapée a été portée ce jeudi 17 décembre par l’enthousiasme de centaines d’élèves qui l’ont rencontrée.",
-      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-17T18:32:54+00:00",
-      "source": "Libération",
-      "category": "Sport",
-      "id": "d85589857e60"
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
-      "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
-      "summary": "Le président russe a de nouveau vanté, jeudi, l’arsenal militaire russe et la capacité du pays à « repousser toute agression », lors d’une réunion annuelle de responsables du ministère de la défense.",
-      "image": "https://img.lemde.fr/2026/12/17/753/0/7904/3952/644/322/60/0/b9a2dca_ftp-1-ubl2bd7fewsd-2026-12-17t153748z-596469635-rc2r9pa1cro4-rtrmadp-3-ukraine-crisis-putin-drills.JPG",
-      "published_at": "2026-12-17T19:26:49+01:00",
-      "source": "Le Monde",
-      "category": "International",
-      "id": "a2eb295a578d"
-    },
-    {
-      "title": "Le Monde : la candidature de Luc Bronner à la direction du quotidien validée par le conseil de surveillance",
-      "url": "https://www.liberation.fr/economie/medias/le-monde-la-candidature-de-luc-bronner-a-la-direction-du-groupe-validee-par-le-conseil-de-surveillance-20261217_4XLVBAU6SFFYTFTQLGZR5AWP4Y/",
-      "summary": "Après une première étape franchie ce jeudi 17 décembre, le journaliste de 52 ans se soumettra en mars au suffrage des journalistes, et le 1er juillet, il devrait succéder à Jérôme Fenoglio en poste depuis 2015.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T18:25:29+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "e28ad9491d43"
-    },
-    {
-      "title": "La mairie de Vierzon, d’extrême droite, maintient une crèche de Noël, malgré une décision de justice exigeant son retrait au nom de la laïcité",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/17/la-mairie-d-extreme-droite-de-vierzon-maintient-une-creche-de-noel-malgre-une-decision-de-justice-exigeant-son-retrait-au-nom-de-la-laicite_6822612_823448.html",
-      "summary": "Le tribunal administratif d’Orléans estime que cette crèche « méconnaît le principe de neutralité des personnes publiques » de la loi de 1905 concernant la séparation des Eglises et de l’Etat.",
-      "image": "https://img.lemde.fr/2025/11/27/250/0/3000/1500/644/322/60/0/699d21c_upload-1-xfeuinluw1um-frame-1067.jpg",
-      "published_at": "2026-12-17T19:16:05+01:00",
-      "source": "Le Monde Politique",
-      "category": "Politique",
-      "id": "141956917647"
-    },
-    {
-      "title": "Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html",
-      "summary": "Députés et sénateurs de gauche avaient saisi les sages de la rue Montpensier après l’adoption le 20 novembre du texte porté par un député Les Républicains et soutenu par le gouvernement. Jeudi, le Conseil constitutionnel leur a donné tort.",
-      "image": "https://img.lemde.fr/2026/12/17/0/0/5310/2655/644/322/60/0/40b532d_upload-1-koxteughbyus-afp-20260920-c8tv9yx-v1-highres-francepolicejusticedemo.jpg",
-      "published_at": "2026-12-17T19:15:03+01:00",
-      "source": "Le Monde",
-      "category": "Politique",
-      "id": "2175d5a097ba"
-    },
-    {
-      "title": "«Il faut être droit dans ses valeurs» : le président PS du Centre-Val de Loire suspend ses liens avec la Saxe-Anhalt, passée à l’extrême droite",
-      "url": "https://www.liberation.fr/politique/il-faut-etre-droit-dans-ses-valeurs-le-president-ps-du-centre-val-de-loire-suspend-ses-liens-avec-la-saxe-anhalt-passee-a-lextreme-droite-20261217_HBCZCYZQKZD5LHK3UI35R47P74/",
-      "summary": "La prise de pouvoir de l’AfD dans ce Land allemand, le 8 décembre, a poussé vendredi le dirigeant de la région, François Bonneau, à mettre en sommeil l’accord qui lie les deux localités depuis 2004.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T18:08:21+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "94d8e7ad3f71"
-    },
-    {
-      "title": "Alençon : six blessés graves dans un accident de la route provoqué par des personnes armées et cagoulées",
-      "url": "https://www.liberation.fr/societe/police-justice/alencon-six-blesses-graves-dans-un-accident-de-la-route-provoque-par-des-personnes-armees-et-cagoulees-20261217_G773D5WC7JFQZHMJJLWCCKICBA/",
-      "summary": "A la suite d’un refus d’obtempérer, un véhicule en fuite avec cinq personnes à bord a percuté ce jeudi une voiture dans un carrefour. La conductrice de celle-ci est également gravement touchée. Les enquêteurs cherchent à identifier les fuyards.",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
-      "published_at": "2026-12-17T18:07:43+00:00",
-      "source": "Libération",
-      "category": "Société",
-      "id": "eb287c264b4e"
-    },
-    {
-      "title": "Présidentielle 2027 : Edouard Philippe campe la «stature» face à la «rupture»",
-      "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-edouard-philippe-campe-la-stature-face-a-la-rupture-20261217_54RDVS6A7RH47OPKKOWDRAE66Q/",
-      "summary": "Malgré sa chute dans les sondages, les doutes sur sa campagne, et la dynamique Lisnard, le candidat Horizons conserve sa stratégie. Ses proches croient en une trajectoire à la Chirac en 1995.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-17T18:05:27+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "f0f3917a1394"
-    },
-    {
-      "title": "La mort de casques bleus en Syrie met en lumière l’expansion de l’occupation israélienne dans le sud du pays",
-      "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html",
-      "summary": "L’obus qui a tué quatre casques bleus népalais et en a blessé onze autres dans leur base de la région du mont Hermon a « dévié de sa cible », selon l’armée israélienne.",
-      "image": "https://img.lemde.fr/2026/12/16/278/0/3335/1667/644/322/60/0/8195c68_ftp-1-np20bjzxtqv5-2026-12-16t182248z-2072233984-rc229pakt2el-rtrmadp-3-syria-security-israel-un.JPG",
-      "published_at": "2026-12-17T19:00:09+01:00",
-      "source": "Le Monde Inter",
-      "category": "International",
-      "id": "1f6a9c8bbd79"
     }
   ]
 }
