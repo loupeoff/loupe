@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-23T21:52:37.951658+00:00",
+  "generated_at": "2026-12-24T02:22:00.701915+00:00",
   "article_count": 30,
   "articles": [
+    {
+      "title": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+      "summary": "Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et « prévenir tout préjudice irréparable », selon le juge Myong Joun.",
+      "image": "https://img.lemde.fr/2026/12/16/939/0/5638/2819/644/322/60/0/1718f8d_ftp-1-supgmgoreijx-362f4fc7ad5d44ae8e692f2ea477f7f4-1-b02dbdc98e5a411f9ba9e738202db57f.jpg",
+      "published_at": "2026-12-24T02:26:58+01:00",
+      "source": "Le Monde Inter",
+      "category": "International",
+      "id": "c985eb1e4d23"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+      "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
+      "summary": "Le court cessez-le-feu attendu du 24 au 26 décembre sera le premier à entrer en vigueur parmi les trois qui ont été convenus entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zelensky, précisant que Kiev répondrait de manière symétrique à toute violation russe.",
+      "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg",
+      "published_at": "2026-12-24T00:50:21+01:00",
+      "source": "Le Monde",
+      "category": "International",
+      "id": "ee0571bec2ce"
+    },
+    {
+      "title": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html",
+      "summary": "En raison de réparations complexes, la circulation entre les gares d’Antony et du Guichet reste suspendue. Sur le reste de la ligne, environ deux trains sur trois sont prévus sur le tronçon central, et trois trains sur quatre, au nord, entre Gare du Nord et l’aéroport Paris-Charles-de-Gaulle.",
+      "image": "https://img.lemde.fr/2026/12/24/480/0/5760/2880/644/322/60/0/c7b5b39_upload-1-llzpgvhbskcx-afp-20160309-8l2f8-v1-highres-francepoliticseconomylabourstrike.jpg",
+      "published_at": "2026-12-24T00:33:22+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "eb0d583a3e60"
+    },
+    {
+      "title": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+      "summary": "Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.",
+      "image": "https://img.lemde.fr/2026/12/16/61/0/1984/992/644/322/60/0/3782efb_ftp-1-7hd9kdytoscq-2026-12-16t062549z-703177169-rc2g8patixo8-rtrmadp-3-g20-summit-china.JPG",
+      "published_at": "2026-12-23T23:29:57+01:00",
+      "source": "Le Monde Inter",
+      "category": "International",
+      "id": "07b01d7bec9d"
+    },
+    {
+      "title": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
+      "summary": "Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.",
+      "image": "https://www.franceinfo.fr/pictures/N1dov1UfvVigkE_ZTu39dLokdEI/0x312:5992x3682/432x243/filters:format(jpg)/2026/12/23/6b2c4a1332bf3292420837.jpg",
+      "published_at": "2026-12-23T23:29:15+01:00",
+      "source": "France Info",
+      "category": "International",
+      "id": "21b7139e98b8"
+    },
+    {
+      "title": "« C’est inévitable » : Kevin Feige fait craindre le pire avec l’IA et Marvel",
+      "url": "https://www.numerama.com/pop-culture/2407211-cest-inevitable-kevin-feige-ouvre-la-porte-a-lia-dans-les-prochains-films-marvel.html",
+      "summary": "Alors que l’intelligence artificielle divise Hollywood, et que Denis Villeneuve vient d’assurer que Dune 3 ne contient aucune IA, Kevin Feige se montre plus ouvert. Le président de Marvel Studios estime que l’arrivée de l’IA dans le MCU est inévitable… mais pas question pour autant de remplacer les artistes.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
+      "published_at": "2026-12-23T22:10:00+00:00",
+      "source": "Numerama",
+      "category": "Tech",
+      "id": "a9f7b726e03a"
+    },
     {
       "title": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
       "url": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-[lestitres]",
@@ -33,19 +93,9 @@
       "id": "a4eda33c1a4f"
     },
     {
-      "title": "Guerre en Ukraine : la trêve de 48 heures entre Kiev et Moscou vient de commencer",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]",
-      "summary": "Elle doit durer jusqu'au 25 décembre alors que des bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.",
-      "image": "https://www.franceinfo.fr/pictures/PbEBAVmJayBWW7VuicsX0xo4eqc/0x68:5660x3251/432x243/filters:format(jpg)/2026/12/23/6b2c3b3328261974485172.jpg",
-      "published_at": "2026-12-23T22:21:04+01:00",
-      "source": "France Info",
-      "category": "International",
-      "id": "93d3c212d0ee"
-    },
-    {
       "title": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
       "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
-      "summary": "L’Assemblée générale a confirmé le choix par le Conseil de sécurité, ne parvenant pas à désigner un nouveau secrétaire général permanent, de cette haute responsable chargée de la gestion de l’organisation.",
+      "summary": "Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.",
       "image": "https://img.lemde.fr/2026/12/23/140/0/4889/2444/644/322/60/0/577766a_ftp-1-1s3afcefw0ig-afp-e3by8gv.jpg",
       "published_at": "2026-12-23T22:04:34+01:00",
       "source": "Le Monde Inter",
@@ -83,9 +133,9 @@
       "id": "eefbeb96d9c1"
     },
     {
-      "title": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve ce mercredi soir",
+      "title": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-[lestitres]",
-      "summary": "Elle est censée apporter aux Ukrainiens une bouffée d’oxygène au milieu de l’enfer. Difficile de croire que la trêve de Noël aura lieu entre la Russie et l’Ukraine. Vladimir Poutine bombarde massivement et sans relâche alors qu'un cessez-le-feu doit entrer en vigueur dans moins de deux heures, ce mercredi 23 décembre.",
+      "summary": "Elle est censée apporter aux Ukrainiens une bouffée d’oxygène au milieu de l’enfer. Difficile de croire que la trêve de Noël aura lieu entre la Russie et l’Ukraine. Vladimir Poutine bombarde massivement et sans relâche alors qu'un cessez-le-feu doit entrer en vigueur dans moins de deux heures, mercredi 23 décembre.",
       "image": "https://www.franceinfo.fr/pictures/H1RRiSZ-okJrNhi_CERCkU1be38/34x0:1410x774/432x243/filters:format(jpg)/2026/12/23/6b2c343e0509c181409746.jpg",
       "published_at": "2026-12-23T21:51:50+01:00",
       "source": "France Info",
@@ -98,7 +148,7 @@
       "summary": "La tragédie s’est produite à un moment où l’Afrique du Sud connaît un temps estival instable, avec de fortes chaleurs dans certaines régions tandis que d’autres sont touchées par des pluies intenses et des orages.",
       "image": "https://img.lemde.fr/2025/06/26/282/0/3000/1500/644/322/60/0/64a8647_upload-1-ol256t2987ho-frame-10.jpg",
       "published_at": "2026-12-23T21:51:36+01:00",
-      "source": "Le Monde Inter",
+      "source": "Le Monde",
       "category": "Sport",
       "id": "9592f13c84f4"
     },
@@ -141,6 +191,16 @@
       "source": "France Info",
       "category": "Société",
       "id": "5b003c23dfaf"
+    },
+    {
+      "title": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+      "summary": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.",
+      "image": "https://img.lemde.fr/2025/06/26/250/0/3000/1500/644/322/60/0/f9f4daa_upload-1-ljq0omnzpfie-frame-43.jpg",
+      "published_at": "2026-12-23T21:29:23+01:00",
+      "source": "Le Monde",
+      "category": "Société",
+      "id": "565b00020c6d"
     },
     {
       "title": "Mort de Clint Eastwood : retour sur la carrière d'une légende du cinéma",
@@ -193,21 +253,21 @@
       "id": "3dfc650d1e71"
     },
     {
-      "title": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-      "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
-      "summary": "La courte trêve attendue du 24 au 26 décembre sera la première à entrer en vigueur parmi les trois qui ont été convenues entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zelensky, précisant que Kiev répondrait de manière symétrique à toute violation russe.",
-      "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg",
-      "published_at": "2026-12-23T20:50:26+01:00",
-      "source": "Le Monde",
-      "category": "International",
-      "id": "75ec242b051d"
+      "title": "Repas de Noël : plan de table, sujets à éviter… Les astuces pour un réveillon sans dispute",
+      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/repas-de-noel-plan-de-table-sujets-a-eviter-les-astuces-pour-un-reveillon-sans-dispute_8341988.html#xtor=RSS-3-[lestitres]",
+      "summary": "Alors que plus de huit Français sur dix célèbrent le réveillon de Noël, les repas en famille ne sont pas toujours de tout repos. Entre les longues heures passées à table et les sujets sensibles qui peuvent provoquer des désaccords, voici quelques conseils qui permettent de préserver la bonne humeur.",
+      "image": "https://www.franceinfo.fr/pictures/85Dq0XrhyHIDjjEh48IuIYy3lC0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c277e2368a930538416.jpg",
+      "published_at": "2026-12-23T21:00:16+01:00",
+      "source": "France Info",
+      "category": "Société",
+      "id": "29a0c0f8b134"
     },
     {
       "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
       "url": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
-      "summary": "Alors que les épidémies de grippe, de Covid et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y exercent.",
+      "summary": "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y exercent.",
       "image": "https://img.lemde.fr/2026/12/16/170/0/5624/2812/644/322/60/0/4f28bd7_ftp-1-ehdsjhdhegyw-afp-e2qa4nr.jpg",
-      "published_at": "2026-12-23T20:27:11+01:00",
+      "published_at": "2026-12-23T20:27:10+01:00",
       "source": "Le Monde",
       "category": "Économie",
       "id": "6d5e9a1cf191"
@@ -241,66 +301,6 @@
       "source": "Libération",
       "category": "Politique",
       "id": "22c02d074d13"
-    },
-    {
-      "title": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
-      "summary": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
-      "image": "https://img.lemde.fr/2026/12/17/750/0/4500/2250/644/322/60/0/e37a5df_ftp-1-29hndghcvauq-afp-e2ul434.jpg",
-      "published_at": "2026-12-23T19:58:10+01:00",
-      "source": "Le Monde Inter",
-      "category": "Politique",
-      "id": "9272dffb02d8"
-    },
-    {
-      "title": "«Il a subi les conséquences de la canicule» : le Palais de Tokyo va fermer deux ans pour travaux à partir de l’été 2027",
-      "url": "https://www.liberation.fr/culture/il-a-subi-les-consequences-de-la-canicule-le-palais-de-tokyo-va-fermer-deux-ans-pour-travaux-a-partir-de-lete-2027-20261223_JR3P2TTKRFAHPIU7NXCNBN3P5Q/",
-      "summary": "Dans une interview au «Parisien» ce mercredi 23 décembre, le président du lieu Guillaume Désanges détaille les travaux prévus pour adapter le bâtiment parisien notamment au changement climatique. Sa réouverture au public est prévue début 2030.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-23T18:51:56+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "606d4c36bc14"
-    },
-    {
-      "title": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
-      "summary": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
-      "image": "https://img.lemde.fr/2026/12/23/0/0/3925/1962/644/322/60/0/86474a2_ftp-1-gj17q5pkkl28-3786a17e324b4cfe93b7657c2d7fa466-1-d74eacef456842be8984f97cdb6c5980.jpg",
-      "published_at": "2026-12-23T19:50:57+01:00",
-      "source": "Le Monde Inter",
-      "category": "Politique",
-      "id": "f2094c8eff4f"
-    },
-    {
-      "title": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
-      "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-[lestitres]",
-      "summary": "La CCIJP a été victime d'une cyberattaque et des dizaines de milliers de données, dont des adresses personnelles, ont été mises en ligne par l'auteur du piratage. Un suspect a été interpellé mardi dans le cadre de l'enquête ouverte par la section de lutte contre la cybercriminalité du parquet de Paris.",
-      "image": "https://www.franceinfo.fr/pictures/sLyTtUO26MJfsiKLT2bmnOmLTns/0x264:8256x4908/432x243/filters:format(jpg)/2026/12/23/6b2bed9d552d5170426171.jpg",
-      "published_at": "2026-12-23T19:45:45+01:00",
-      "source": "France Info",
-      "category": "Politique",
-      "id": "343e27394d15"
-    },
-    {
-      "title": "Mort de Clint Eastwood : un farouche conservateur de la nature",
-      "url": "https://www.liberation.fr/environnement/biodiversite/mort-de-clint-eastwood-un-farouche-conservateur-de-la-nature-20261223_32BQYLEF5BGN5FWVTH7Y5REB3M/",
-      "summary": "Sensible au bien-être animal et à la beauté des paysages, le «cow-boy végétarien» a racheté des terres en Californie pour les préserver de projets immobiliers.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-23T18:39:03+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "6b0d219c2581"
-    },
-    {
-      "title": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "summary": "L’Agence nationale de sécurité sanitaire a mis en consultation son projet d’avis pendant les fêtes de fin d’année, afin de permettre l’utilisation de la flupyradifurone en traitement des semences de betteraves à sucre.",
-      "image": "https://img.lemde.fr/2026/12/22/607/0/5200/2600/644/322/60/0/95b1ca7_upload-1-zxtyxfnk1hxs-bios-2578147.jpg",
-      "published_at": "2026-12-23T19:29:43+01:00",
-      "source": "Le Monde",
-      "category": "Société",
-      "id": "aaabbdf0902f"
     }
   ]
 }
