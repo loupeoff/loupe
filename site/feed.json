@@ -1,306 +1,306 @@
 {
-  "generated_at": "2026-12-26T09:41:23.901173+00:00",
+  "generated_at": "2026-12-26T16:12:37.079423+00:00",
   "article_count": 30,
   "articles": [
     {
-      "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
-      "url": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
-      "summary": "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presque abandonné le terminal au profit des Projects et du cloud.",
+      "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
+      "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025.",
+      "image": "https://img.lemde.fr/2026/12/22/512/0/3071/1535/644/322/60/0/97e3b11_upload-1-v54hfrq9c4c8-044-millerand-5h9a5880.jpg",
+      "published_at": "2026-12-26T17:00:12+01:00",
+      "source": "Le Monde",
+      "category": "Sport",
+      "id": "0c58ed5c5bef"
+    },
+    {
+      "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes, c’est tout »",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
+      "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du Dniepr. Parmi eux, des déplacés, des retraités, des étudiants et des cheminots racontent un pays épuisé par la guerre.",
+      "image": "https://img.lemde.fr/2026/12/26/980/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg",
+      "published_at": "2026-12-26T17:00:04+01:00",
+      "source": "Le Monde",
+      "category": "International",
+      "id": "24d31999a599"
+    },
+    {
+      "title": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
+      "url": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'artiste franco-marocain a été arrêté jeudi. La justice française le soupçonne d'avoir commandité des assassinats qui ont fait deux morts.",
+      "image": "https://www.franceinfo.fr/pictures/uuKFrQo08Hq3RMwW_x2kOsCw-tg/0x0:5393x3033/432x243/filters:format(jpg)/2026/12/26/6b2fe2d94d4fb209926892.jpg",
+      "published_at": "2026-12-26T16:57:17+01:00",
+      "source": "France Info",
+      "category": "Sport",
+      "id": "75dc8efbc7c8"
+    },
+    {
+      "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky met en garde contre de nouvelles frappes russes avant le Nouvel An",
+      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html",
+      "summary": "Le président ukrainien a par ailleurs dénoncé les dernières attaques de Moscou menées avant et après l’expiration de la trêve de Noël.",
+      "image": "https://img.lemde.fr/2026/12/26/0/0/3042/1521/644/322/60/0/8a47b70_ftp-1-hmqovatx1rae-2026-12-26t124052z-2016077022-rc2ofpaypf9z-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+      "published_at": "2026-12-26T16:53:49+01:00",
+      "source": "Le Monde Inter",
+      "category": "Politique",
+      "id": "26cb2a1f8640"
+    },
+    {
+      "title": "\"La voix du diable\" : le roman graphique qui raconte la genèse et la fabrication de \"L'Exorciste\", un film qui a \"terrorisé le monde\"",
+      "url": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html#xtor=RSS-3-[lestitres]",
+      "summary": "Céline Graf, Yann Graf et Yuri Alessandro Di Curzio illustrent la manière dont la dynamique d'un duo d'artistes a réussi à produire \"un phénomène culturel\".",
+      "image": "https://www.franceinfo.fr/pictures/mbMcb_rXxjYCiOxPT-_GXDuc_6c/0x1273:2373x2608/432x243/filters:format(jpg)/2026/12/24/6b2c70c9e21d8640293695.jpg",
+      "published_at": "2026-12-26T16:52:42+01:00",
+      "source": "France Info",
+      "category": "Culture",
+      "id": "33ed270911ea"
+    },
+    {
+      "title": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+      "summary": "Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts.",
+      "image": "https://img.lemde.fr/2026/12/09/1149/0/1609/804/644/322/60/0/f6659a4_ftp-1-rau3z1wmcuaz-2026-12-09t160945z-1675035357-rc2e4pakobaz-rtrmadp-3-iran-crisis-saudi-yemen.JPG",
+      "published_at": "2026-12-26T16:45:28+01:00",
+      "source": "Le Monde Inter",
+      "category": "International",
+      "id": "353a7abbc2c8"
+    },
+    {
+      "title": "Le Hezbollah bloque les accès à l'aéroport de Beyrouth après une trêve à Noël pour protester contre une décision du gouvernement libanais",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'organisation proche du régime iranien réagit à confiscation d'une demi-tonne d'explosifs lui appartenant.",
+      "image": "https://www.franceinfo.fr/pictures/nbuxUdmBr01lHYpBneHBfBDa20g/0x534:5413x3578/432x243/filters:format(jpg)/2026/12/26/6b2fdeff39b8a119734819.jpg",
+      "published_at": "2026-12-26T16:37:35+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "f9261ad7a2a0"
+    },
+    {
+      "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
+      "url": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
+      "image": "https://www.franceinfo.fr/pictures/shlwTe33ydDPCAc5QocBYgwylT8/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/26/6b2fd80196d83358950621.jpg",
+      "published_at": "2026-12-26T16:32:54+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "f61482e66b88"
+    },
+    {
+      "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+      "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans.",
+      "image": "https://img.lemde.fr/2026/02/25/63/0/1500/750/644/322/60/0/d30193e_upload-1-ks0q788kaqim-frame-1017.jpg",
+      "published_at": "2026-12-26T16:30:04+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "789568e434e5"
+    },
+    {
+      "title": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
+      "url": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
+      "summary": "Pour voter à l'élection présidentielle de 2027, il faut être inscrit sur les listes électorales au plus tard le 5 mars 2027, ou le 1er avril dans quelques cas précis. Le scrutin a en effet été avancé aux 11 et 25 avril, a annoncé l'Élysée le 23 décembre 2026.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-26T09:11:24+00:00",
+      "published_at": "2026-12-26T15:30:00+00:00",
       "source": "Numerama",
       "category": "Politique",
-      "id": "d93d51486475"
+      "id": "8a423a1c54d6"
     },
     {
-      "title": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html",
-      "summary": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
-      "image": "https://img.lemde.fr/2026/12/25/666/0/8000/4000/644/322/60/0/50815e0_upload-1-tovg9fadmwst-afp-20260115-92rx29g-v1-highres-franceenvironmentclimateerosion.jpg",
-      "published_at": "2026-12-26T10:00:12+01:00",
-      "source": "Le Monde Politique",
-      "category": "Politique",
-      "id": "5c3ca5387741"
-    },
-    {
-      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
-      "url": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées lors de premières recherches, a annoncé la sous-préfète, Hélène Geronimi samedi matin lors d'un point-presse.",
-      "image": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png",
-      "published_at": "2026-12-26T09:54:23+01:00",
-      "source": "France Info",
-      "category": "Société",
-      "id": "02cf986f7f43"
-    },
-    {
-      "title": "Jumelles défenestrées à Pantin : le mis en cause va être mis en examen dans la journée",
-      "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
-      "summary": "L’ex-compagnon de la mère des deux petites, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité.",
+      "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
+      "url": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
+      "summary": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violences des forces de l’ordre.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-26T08:23:30+00:00",
+      "published_at": "2026-12-26T15:13:39+00:00",
       "source": "Libération",
       "category": "Politique",
-      "id": "875d2b440a39"
+      "id": "33fdd33d26d6"
     },
     {
-      "title": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
-      "url": "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html",
-      "summary": "Netflix a profité de Noël pour présenter le nouveau couple de sa romance en costumes. La plateforme annonce aussi un changement bienvenu, avec huit épisodes disponibles dès le premier jour.",
-      "image": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?w=1200",
-      "published_at": "2026-12-26T08:19:46+00:00",
-      "source": "Numerama",
-      "category": "Culture",
-      "id": "c79a09460e45"
+      "title": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-quatre-personnes-ont-ete-tuees-dans-des-tirs-israeliens-selon-les-secours_8345183.html#xtor=RSS-3-[lestitres]",
+      "summary": "Selon la défense civile, deux personnes ont péri à l'ouest de Beit Lahia. Deux autres ont été tuées dans une frappe aérienne dans le camp de réfugiés d'Al-Chati, dans l'ouest de la ville de Gaza. Un responsable de l'hôpital Al-Chifa a confirmé la réception des quatre corps.",
+      "image": "https://www.franceinfo.fr/pictures/PG6FFXSyhDn_o1LfaimyTuUDbHQ/0x0:5143x2892/432x243/filters:format(jpg)/2026/12/26/6b2fb633392d1703724462.jpg",
+      "published_at": "2026-12-26T15:56:53+01:00",
+      "source": "France Info",
+      "category": "International",
+      "id": "38f1ce2e2180"
     },
     {
-      "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
+      "title": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html#xtor=RSS-3-[lestitres]",
+      "summary": "Plusieurs départements sont particulièrement concernés par cette nouvelle vague de reconnaissance dont La Moselle, la Meurthe-et-Moselle et la Gironde.",
+      "image": "https://www.franceinfo.fr/pictures/8pIogTX7g_-fOVfd88PITUc5fqo/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/26/6b2fcd4901945682089634.jpg",
+      "published_at": "2026-12-26T15:37:56+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "a46d2366c9e1"
+    },
+    {
+      "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+      "summary": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la communauté mathématique se mobilise et lui soumet des problèmes.",
+      "image": "https://img.lemde.fr/2026/12/25/37/0/1267/633/644/322/60/0/922a493_upload-1-f0gpvzobg7ac-image.png",
+      "published_at": "2026-12-26T15:30:10+01:00",
+      "source": "Le Monde",
+      "category": "International",
+      "id": "205417a75472"
+    },
+    {
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
+      "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le père.",
+      "image": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg",
+      "published_at": "2026-12-26T15:28:04+01:00",
+      "source": "France Info",
+      "category": "Sport",
+      "id": "52e9a9fc1851"
+    },
+    {
+      "title": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+      "summary": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain.",
+      "image": "https://www.franceinfo.fr/pictures/r8Xr2ttFGalHR4AP5yMD_QxJEL8/0x0:5640x3172/432x243/filters:format(jpg)/2026/12/26/6b2f94232d62f394704816.jpg",
+      "published_at": "2026-12-26T15:26:20+01:00",
+      "source": "France Info",
+      "category": "Sport",
+      "id": "07b211d1c9f6"
+    },
+    {
+      "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
+      "url": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
+      "summary": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France.",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
+      "published_at": "2026-12-26T14:26:00+00:00",
+      "source": "Libération",
+      "category": "Société",
+      "id": "be10590784b2"
+    },
+    {
+      "title": "Au Tchad, 56 militaires tués dans des combats contre Boko Haram",
       "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
-      "summary": "L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme».",
+      "summary": "L’armée affirme avoir tué plus de 200 jihadistes dans des affrontements jeudi 24 décembre dans la région du lac Tchad. Les assaillants sont «venus du Niger», selon le président tchadien.",
       "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-26T08:14:08+00:00",
+      "published_at": "2026-12-26T14:25:47+00:00",
       "source": "Libération",
       "category": "Politique",
       "id": "f2bff2cab2bf"
     },
     {
-      "title": "Cela fait \"60 ans qu’il n'avait pas fait aussi chaud le jour de Noël\", note le météorologue Patrick Marlière",
-      "url": "https://www.franceinfo.fr/environnement/meteo/cela-fait-60-ans-qu-il-n-avait-pas-fait-aussi-chaud-le-jour-de-noel-note-le-meteorologue-patrick-marliere_8345018.html#xtor=RSS-3-[lestitres]",
-      "summary": "Les températures en moyenne sur le territoire étaient \"entre 5 et 7°C au-dessus des normales de saison\", explique sur franceinfo le météorologue, avec à certains endroits des températures déjà printanières, voire quasi estivales.",
-      "image": "https://www.franceinfo.fr/pictures/luGJkTK6ASEFcr7P0AvcTKXPm-4/0x373:4743x3041/432x243/filters:format(jpg)/2026/12/26/6b2f87da3f8db035370661.jpg",
-      "published_at": "2026-12-26T09:13:56+01:00",
-      "source": "France Info",
-      "category": "Société",
-      "id": "9193f3c5f6e1"
-    },
-    {
-      "title": "«Zapper Bolloré», affaire Thélyson Orélien… Nos temps forts culturels de l’année 2026",
-      "url": "https://www.liberation.fr/plus/numeros-speciaux/zapper-bollore-affaire-thelyson-orelien-nos-temps-forts-culturels-de-lannee-2026-20261226_ZER7FMUJVZCHVKT7W7CSDFPCIU/",
-      "summary": "Du phénomène «GTA VI» au succès de «Notre Salut», tour d’horizon des événements qui ont marqué l’actualité pour «Libé».",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-26T08:11:00+00:00",
-      "source": "Libération",
-      "category": "Politique",
-      "id": "ea72c498e22f"
-    },
-    {
-      "title": "Les destins suspendus des travailleurs sous OQTF : «Au lieu de leur pourrir la vie, on devrait les remercier»",
-      "url": "https://www.liberation.fr/societe/immigration/les-destins-suspendus-des-travailleurs-sous-oqtf-au-lieu-de-leur-pourrir-la-vie-on-devrait-les-remercier-20261226_RPODLYFQNFFOTCYWMKAN3KWIMY/",
-      "summary": "Ils œuvrent en tant qu’artisan, enseignant, médecin, parfois depuis plusieurs années. Du jour au lendemain, une obligation de quitter le territoire français vient tout balayer. De la Creuse à la région parisienne, «Libé» raconte la vie de ces exilés.",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
-      "published_at": "2026-12-26T08:00:00+00:00",
-      "source": "Libération",
-      "category": "Société",
-      "id": "cd2d7761a532"
-    },
-    {
-      "title": "Pas de répit pour les PV : malgré le piratage du site des amendes et l’impossibilité de payer en ligne, la majoration court toujours",
-      "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
-      "summary": "Le paiement en ligne des amendes est suspendu depuis le 24 décembre 2026, après la diffusion de données liées à 2,7 millions de contraventions. Les délais de paiement, eux, n'ont pas bougé.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
-      "published_at": "2026-12-26T07:58:13+00:00",
-      "source": "Numerama",
-      "category": "Tech",
-      "id": "e1733b202ab3"
-    },
-    {
-      "title": "Une carte détaillée et inédite de l'état de nos forêts anciennes produite par l'Inrae pour mieux appréhender les zones à protéger",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/une-carte-detaillee-et-inedite-de-l-etat-de-nos-forets-anciennes-produite-par-l-inrae-pour-mieux-apprehender-les-zones-a-proteger_8345006.html#xtor=RSS-3-[lestitres]",
-      "summary": "Cette carte a été réalisée à partir de la première carte d’état-major datant de 1850. Elle apporte de nouveaux éléments pour la conservation de la nature et constitue un nouvel outil d’aide à la prise de décisions pour l'avenir de nos forêts.",
-      "image": "https://www.franceinfo.fr/pictures/4DoWrVicp22KgN3R2RWY52XsLgg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2f6f9c37c96103417908.png",
-      "published_at": "2026-12-26T08:54:02+01:00",
-      "source": "France Info",
-      "category": "Politique",
-      "id": "be988400ce6e"
-    },
-    {
-      "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
+      "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 immeubles privés de chauffage",
       "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
-      "summary": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. L’armée dénombre onze blessés.",
+      "summary": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. Volodymyr Zelensky demande une «aide d’urgence supplémentaire» à l’Union européenne.",
       "image": "https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200",
-      "published_at": "2026-12-26T07:45:17+00:00",
+      "published_at": "2026-12-26T14:23:17+00:00",
       "source": "Libération",
       "category": "International",
       "id": "1ccf1a446f87"
     },
     {
-      "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
-      "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
-      "summary": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
-      "image": "https://img.lemde.fr/2026/12/26/241/0/1200/600/644/322/60/0/52b9ed6_ftp-1-vl4kt0fqahue-afp-e3ep6g3.jpg",
-      "published_at": "2026-12-26T08:45:02+01:00",
+      "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+      "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
+      "summary": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983.",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
+      "published_at": "2026-12-26T14:13:46+00:00",
+      "source": "Libération",
+      "category": "Sport",
+      "id": "abc7f171e2dd"
+    },
+    {
+      "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+      "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.",
+      "image": "https://img.lemde.fr/2026/12/24/631/0/6000/3000/644/322/60/0/36ddb15_ftp-1-z6ya7dgjd3de-afp-e3db3rm.jpg",
+      "published_at": "2026-12-26T15:05:56+01:00",
       "source": "Le Monde",
       "category": "Société",
-      "id": "1b8b3b25171f"
+      "id": "8148b577b81a"
     },
     {
-      "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
-      "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-[lestitres]",
-      "summary": "D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés.",
-      "image": "https://www.franceinfo.fr/pictures/ERI_780qepeC2KcxFW0YXqVxfvQ/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/26/6b2f6e2a3438f047478576.jpg",
-      "published_at": "2026-12-26T08:37:21+01:00",
+      "title": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+      "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le Canadien Joshua Kutryk et Anil Menon, de la Nasa, doivent remplacer un circuit de refroidissement externe, tombé en panne lundi.",
+      "image": "https://www.franceinfo.fr/pictures/g_xgtA83Uu2Uq3WAYYV-p2admls/0x0:2560x1440/432x243/filters:format(jpg)/2026/12/26/6b2f9a202f22c190186670.jpg",
+      "published_at": "2026-12-26T15:00:24+01:00",
       "source": "France Info",
-      "category": "Sport",
-      "id": "5965be21b6d2"
+      "category": "Politique",
+      "id": "57fc1f42b0d2"
     },
     {
-      "title": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
-      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
-      "summary": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
-      "image": "https://img.lemde.fr/2026/12/26/54/0/655/327/644/322/60/0/3b457d4_upload-1-qktcn7rma6ez-inde.png",
-      "published_at": "2026-12-26T08:34:40+01:00",
+      "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
+      "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays.",
+      "image": "https://img.lemde.fr/2026/12/21/47/0/1500/750/644/322/60/0/c15715f_ftp-1-ljavpjnjocxs-456574-3562466.jpg",
+      "published_at": "2026-12-26T15:00:10+01:00",
       "source": "Le Monde",
-      "category": "Politique",
-      "id": "4dda8ba3251c"
+      "category": "Culture",
+      "id": "6f4fb3781e1c"
     },
     {
-      "title": "Dans l’Eure, une femme et son fils de 6 ans percutés par deux trains successifs",
-      "url": "https://www.liberation.fr/societe/police-justice/dans-leure-une-femme-et-son-fils-de-six-percutes-par-deux-trains-successifs-20261226_5SLHNMPZSJFKZKFCS3X647LWGA/",
-      "summary": "Les deux accidents ont eu lieu vendredi 25 décembre dans l’après-midi. Dans des circonstances encore inconnues, le garçon a d’abord été frappé, avant que sa mère, qui cherchait à le préserver, ne soit touchée.",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200",
-      "published_at": "2026-12-26T07:32:05+00:00",
-      "source": "Libération",
-      "category": "Société",
-      "id": "f4e58ae460d5"
-    },
-    {
-      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
-      "url": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-[lestitres]",
-      "summary": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies.",
-      "image": "https://www.franceinfo.fr/pictures/nIjfobIolCbhpxeYPuiBK7QesEw/78x447:1444x1216/432x243/filters:format(jpg)/2026/12/25/6b2ea4ffb9701910516994.jpg",
-      "published_at": "2026-12-26T08:19:20+01:00",
-      "source": "France Info",
-      "category": "Sport",
-      "id": "c7305d805332"
-    },
-    {
-      "title": "En Europe, une Gen Z en colère qui cherche son avenir politique",
-      "url": "https://www.liberation.fr/international/europe/en-europe-une-gen-z-en-colere-qui-cherche-son-avenir-politique-20261226_VKREKQWDZRF6NDDD32D376I4LI/",
-      "summary": "D’un pays à l’autre, les revendications de la jeunesse diffèrent mais les slogans et les modes d’action circulent. Derrière les mobilisations de cet automne se dessine une même inquiétude face à l’avenir.",
-      "image": "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?w=1200",
-      "published_at": "2026-12-26T07:03:00+00:00",
-      "source": "Libération",
-      "category": "Économie",
-      "id": "d45d100bc07f"
-    },
-    {
-      "title": "Vous avez reçu de l’argent ou une carte cadeau à Noël ? Ne faites pas cette erreur",
-      "url": "https://www.numerama.com/tech/2147747-vous-avez-recu-de-largent-ou-une-carte-cadeau-a-noel-ne-faites-pas-cette-erreur.html",
-      "summary": "Une enveloppe, un virement, une carte cadeau, et déjà trois onglets ouverts sur des fiches produits. Avant de valider le panier, prenez deux minutes, car il est très facile de mal dépenser son argent de Noël.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
-      "published_at": "2026-12-26T07:00:00+00:00",
-      "source": "Numerama",
-      "category": "Tech",
-      "id": "f352cbc17fcc"
-    },
-    {
-      "title": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
-      "summary": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
-      "image": "https://www.franceinfo.fr/pictures/RU3sp5yhHGtvzJesK001Mqhq3x8/0x39:1024x615/432x243/filters:format(jpg)/2026/12/26/6b2f64fb759c4860936206.jpg",
-      "published_at": "2026-12-26T07:56:42+01:00",
-      "source": "France Info",
-      "category": "Sport",
-      "id": "0b11563f4f81"
-    },
-    {
-      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
-      "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]",
-      "summary": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie",
-      "image": "https://www.franceinfo.fr/pictures/8ejLJLpIadl0yAVcnQ-DAm4WO7g/0x0:1200x675/432x243/filters:format(jpg)/2026/12/26/6b2f63c8a6d46046997035.jpg",
-      "published_at": "2026-12-26T07:52:51+01:00",
-      "source": "France Info",
-      "category": "Sport",
-      "id": "6df8ac2d754c"
-    },
-    {
-      "title": "Comment associations et autorités luttent contre le trafic d’animaux sauvages sur les réseaux sociaux",
-      "url": "https://www.liberation.fr/environnement/animaux/comment-associations-et-autorites-luttent-contre-le-trafic-danimaux-sauvages-sur-les-reseaux-sociaux-20261226_NNEYY37LTFC37GIIMAENP3LWEE/",
-      "summary": "Face à la mode des «animaux sauvages domestiqués», les organismes publics et les collectifs de protection des espèces sauvages tentent d’identifier les auteurs d’infraction s’affichant en ligne. Une tâche délicate, tant par le nombre de dossiers que par la difficulté à établir leur éventuelle illégalité.",
+      "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
+      "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
+      "summary": "L’ex-compagnon de la mère des deux petites, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité.",
       "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-26T06:45:00+00:00",
+      "published_at": "2026-12-26T13:56:43+00:00",
       "source": "Libération",
       "category": "Sport",
-      "id": "ea24ebc22e1f"
+      "id": "875d2b440a39"
     },
     {
-      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-      "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-      "summary": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
-      "image": "https://www.franceinfo.fr/pictures/EoSpXrKDZmemShtS_heBmYO8qWo/0x0:1200x675/432x243/filters:format(jpg)/2026/12/26/6b2f61456cb8e591580961.jpg",
-      "published_at": "2026-12-26T07:41:17+01:00",
-      "source": "France Info",
-      "category": "International",
-      "id": "ddb1d9da283f"
-    },
-    {
-      "title": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
-      "url": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/",
-      "summary": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fracturer davantage un camp déjà divisé et de préparer, au nom de la conquête du centre, un renoncement au rassemblement du bloc de gauche sur le temps long, dénoncent 140 militant·e·s socialistes.",
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200",
-      "published_at": "2026-12-26T06:20:00+00:00",
-      "source": "Libération",
+      "title": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html",
+      "summary": "Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite.",
+      "image": "https://img.lemde.fr/2026/12/26/472/0/5670/2835/644/322/60/0/947f6fd_ftp-1-tndzr9wmh7ol-2026-12-26t133352z-1578801601-rc2nfpaaq9ax-rtrmadp-3-lebanon-security-hezbollah.JPG",
+      "published_at": "2026-12-26T14:50:14+01:00",
+      "source": "Le Monde Inter",
       "category": "Politique",
-      "id": "93861beb38fe"
+      "id": "974b25e89e75"
     },
     {
-      "title": "La gauche de la gauche, à laquelle je tiens, ne doit pas succomber tout entière au mélenchonisme, par Robert Hirsch",
-      "url": "https://www.liberation.fr/idees-et-debats/tribunes/la-gauche-de-la-gauche-a-laquelle-je-tiens-ne-doit-pas-succomber-tout-entiere-au-melenchonisme-par-robert-hirsch-20261226_GFVPALNURJGLJAFZN6UGHKB3JE/",
-      "summary": "Dans une lettre ouverte à ses camarades de l’Après, Debout, Génération·s, NPA, PCF, l’historien estime que la gauche ne peut se réunir à nouveau qu’en rompant avec l’antisémitisme que produit Jean-Luc Mélenchon. Redevenir la défenseuse de toutes celles et tous ceux qui subissent une oppression. Sans distinction aucune.",
+      "title": "Un homme soupçonné d'avoir assassiné son ex-compagne mis en examen et placé en détention provisoire à La Réunion",
+      "url": "https://la1ere.franceinfo.fr/reunion/feminicide-presume-a-saint-joseph-le-principal-suspect-fabrice-hoarau-reconnait-les-faits-et-est-place-en-detention-1770761.html#xtor=RSS-3-[lestitres]",
+      "summary": "Fabrice Hoarau, principal suspect dans l'affaire de la mort de l'enseignante retrouvée décédée le 18 novembre dernier dans sa piscine à Saint-Joseph, a avoué les faits qui lui sont reprochés. En attendant son jugement, il a été placé en détention provisoire à Domenjod.",
+      "image": "https://www.franceinfo.fr/pictures/mV36iMninISwWV4PSfQq-9F_Kdg/432x243/filters:format(jpg)/2026/12/26/6b2fa5f559b6c410900731.jpg",
+      "published_at": "2026-12-26T14:47:43+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "0355526d9017"
+    },
+    {
+      "title": "Le rappeur Maes interpellé au Maroc, suspecté d’avoir commandité des assassinats",
+      "url": "https://www.liberation.fr/societe/police-justice/le-rappeur-maes-interpelle-au-maroc-suspecte-davoir-commandite-des-assassinats-20261226_WJ4SMNY7NRBODMJHCQXTFJINE4/",
+      "summary": "De son vrai Walid Georgey, l’artiste de 31 ans a été arrêté jeudi 24 décembre sur la base d’un mandat émis par la France. Il est mis en cause dans trois attaques ayant fait deux morts en Seine-Saint-Denis.",
       "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-26T06:20:00+00:00",
+      "published_at": "2026-12-26T13:47:06+00:00",
       "source": "Libération",
       "category": "Sport",
-      "id": "49583fbfa1fe"
+      "id": "d581bb473cb4"
     },
     {
-      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-      "summary": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
+      "summary": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage.",
       "image": "https://www.franceinfo.fr/pictures/HY7HTePZ3H0jmX8oDi9XgHcM_Ds/0x520:5000x3333/432x243/filters:format(jpg)/2026/12/26/6b2f835bb986c572011834.jpg",
-      "published_at": "2026-12-26T07:16:54+01:00",
+      "published_at": "2026-12-26T14:41:58+01:00",
       "source": "France Info",
       "category": "International",
       "id": "68013dbcc790"
     },
     {
-      "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]",
-      "summary": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front.",
-      "image": "https://www.franceinfo.fr/pictures/500CauAkJDg_SZvr-XbaZpyKtRM/24x0:1648x913/432x243/filters:format(jpg)/2026/12/24/6b2cf63a1cd02310348714.jpg",
-      "published_at": "2026-12-26T07:01:23+01:00",
-      "source": "France Info",
-      "category": "International",
-      "id": "8620593002af"
-    },
-    {
-      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
-      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
-      "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
-      "image": "https://www.franceinfo.fr/pictures/tx8_oiHjBVZ_FtN1md-nEmzeMEQ/0x32:5976x3393/432x243/filters:format(jpg)/2026/12/21/6b290c9dc2643050704173.jpg",
-      "published_at": "2026-12-26T07:00:36+01:00",
-      "source": "France Info",
-      "category": "Politique",
-      "id": "c001ea5bd913"
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-      "summary": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
-      "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg",
-      "published_at": "2026-12-26T06:25:57+01:00",
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+      "summary": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
+      "image": "https://img.lemde.fr/2026/12/26/33/0/1066/533/644/322/60/0/a1228a8_ftp-1-s16kpskus8bd-2026-12-26t055813z-1807321151-rc2bfpacf8z6-rtrmadp-3-usa-defence-cuba.JPG",
+      "published_at": "2026-12-26T14:29:38+01:00",
       "source": "Le Monde",
       "category": "International",
-      "id": "99595871616b"
+      "id": "2cd76d303ae5"
     },
     {
-      "title": "En plein Noël, Alpine demande l’arrêt immédiat de ses A390 pour un risque d’incendie",
-      "url": "https://www.numerama.com/vroom/2408357-en-plein-noel-alpine-demande-larret-immediat-de-ses-a390-pour-un-risque-dincendie.html",
-      "summary": "Par précaution, Alpine a demandé aux propriétaires d'A390 d’arrêter de rouler, à cause d’un défaut possible de l’onduleur arrière qui pourrait provoquer un incendie. Les premiers appels sont arrivés ce jeudi 24 décembre, le jour du réveillon.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
-      "published_at": "2026-12-26T05:12:00+00:00",
-      "source": "Numerama",
-      "category": "Tech",
-      "id": "46df7cbac5d4"
+      "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
+      "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
+      "summary": "Fadella Ouidef, 41 ans, est la cible de propos injurieux et racistes depuis son passage dans un programme de David Pujadas. Elle a saisi la justice et l’Arcom après une insulte proférée lundi par le polémiste Erik Tegner, révèle «le Parisien» samedi 26 décembre.",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
+      "published_at": "2026-12-26T13:24:13+00:00",
+      "source": "Libération",
+      "category": "Sport",
+      "id": "78dc04f9b6ee"
     }
   ]
 }
