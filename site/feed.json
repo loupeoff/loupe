@@ -1,16 +1,66 @@
 {
-  "generated_at": "2026-12-29T22:39:26.056722+00:00",
+  "generated_at": "2026-12-30T03:25:10.254256+00:00",
   "article_count": 30,
   "articles": [
     {
-      "title": "Après les frappes américaines sur La Havane, Washington rouvre la majorité de l'espace aérien cubain aux compagnies américaines",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
-      "summary": "L'agence américaine de l'aviation civile avait initialement invoqué les \"risques associés à des activités militaires en cours\" pour interdire l'espace aérien cubain aux compagnies aériennes américaines.",
-      "image": "https://www.franceinfo.fr/pictures/51z-IaAdYvjNrlQPRONpWMmDqmE/0x233:8047x4759/432x243/filters:format(jpg)/2026/12/29/6b3434ff5e1ca085539154.jpg",
-      "published_at": "2026-12-29T23:32:41+01:00",
-      "source": "France Info",
+      "title": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+      "summary": "Les deux hommes, ex-chef d’Etat-major et ancien ministre, tous deux candidats à l’élection présidentielle de 2016, avaient été condamnés en 2018 et 2019 à vingt ans de prison.",
+      "image": "https://img.lemde.fr/2020/07/03/133/0/4818/2409/644/322/60/0/17da4aa_275716713-RTS1R0C9.JPG",
+      "published_at": "2026-12-30T02:14:45+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "2942c9d6d568"
+    },
+    {
+      "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+      "summary": "Le président américain a expliqué que son secrétaire d’Etat avait exposé aux autorités cubaines les « conditions » des Etats-Unis et a assuré que Marco Rubio échangeait en permanence avec des responsables cubains.",
+      "image": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
+      "published_at": "2026-12-30T01:44:11+01:00",
+      "source": "Le Monde",
+      "category": "Politique",
+      "id": "db1c16009c30"
+    },
+    {
+      "title": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+      "summary": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
+      "image": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG",
+      "published_at": "2026-12-30T01:36:25+01:00",
+      "source": "Le Monde",
       "category": "International",
-      "id": "8d55d1eaad70"
+      "id": "5b926aec32f8"
+    },
+    {
+      "title": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+      "summary": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
+      "image": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG",
+      "published_at": "2026-12-29T23:59:23+01:00",
+      "source": "Le Monde",
+      "category": "Tech",
+      "id": "eceb2090498e"
+    },
+    {
+      "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+      "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+      "summary": "L'intrus a accédé à \"des copies de code\" de deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Charbon. La maison mère de Google a déclaré l'intrusion dans la catégorie boursière des incidents de cybersécurité \"importants\".",
+      "image": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg",
+      "published_at": "2026-12-29T23:55:45+01:00",
+      "source": "France Info",
+      "category": "Tech",
+      "id": "28450e6b31ae"
+    },
+    {
+      "title": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
+      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-[lestitres]",
+      "summary": "Paul Jorion avait prévu dans un livre la crise des subprimes aux Etats-Unis. \"Il s'est éteint mardi à Vannes des suites d'un cancer\", a annoncé son fils Sylvestre Sbille.",
+      "image": "https://www.franceinfo.fr/pictures/yr2WMh7vzThTncwHFRHWr8oMKxo/0x207:3872x2385/432x243/filters:format(jpg)/2026/12/29/6b3436d427651022244672.jpg",
+      "published_at": "2026-12-29T23:41:07+01:00",
+      "source": "France Info",
+      "category": "Culture",
+      "id": "65dc6f0b8672"
     },
     {
       "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
@@ -61,6 +111,16 @@
       "source": "France Info",
       "category": "Sport",
       "id": "de3c77550b65"
+    },
+    {
+      "title": "Les images spectaculaires de la dernière éruption du volcan Kilauea à Hawaï",
+      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html#xtor=RSS-3-[lestitres]",
+      "summary": "Le volcan Kilauea, situé sur la Grande-Île d’Hawaï, est entré en éruption pour la 59e fois en deux ans, lundi 28 décembre. L’épisode éruptif est terminé, mais un prochain est à prévoir dans les semaines à venir selon les experts.",
+      "image": "https://www.franceinfo.fr/pictures/ZH0NDGOlsQHCaVojlMWku-gXjKs/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b342d184abc4597792045.jpg",
+      "published_at": "2026-12-29T22:59:44+01:00",
+      "source": "France Info",
+      "category": "Politique",
+      "id": "23b81d72ff89"
     },
     {
       "title": "Les résolutions du Nouvel An marchent plus souvent qu'on ne le croit, selon une étude",
@@ -233,16 +293,6 @@
       "id": "7c00b866ef9e"
     },
     {
-      "title": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »",
-      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
-      "summary": "Le représentant américain, Mike Waltz, a accusé les autorités de l’île de constituer des réserves de drones également utilisés, selon lui, par le groupe armé yéménite pour attaquer des navires en mer Rouge.",
-      "image": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg",
-      "published_at": "2026-12-29T20:24:50+01:00",
-      "source": "Le Monde Inter",
-      "category": "International",
-      "id": "4f2788495c15"
-    },
-    {
       "title": "Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire »",
       "url": "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html",
       "summary": "La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue ; les deux adultes ont été placés sous contrôle judiciaire, selon le parquet de Montpellier.",
@@ -251,56 +301,6 @@
       "source": "Le Monde",
       "category": "Sport",
       "id": "a33877b1233c"
-    },
-    {
-      "title": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros",
-      "url": "https://www.franceinfo.fr/culture/les-pertes-liees-a-la-greve-a-l-opera-de-paris-s-elevent-desormais-a-6-2-millions-d-euros_8348978.html#xtor=RSS-3-[lestitres]",
-      "summary": "Depuis le début du mouvement social, 17 représentations ont été annulées, apprend mardi France Inter. Les salariés portent notamment des revendications salariales, \"non réglées depuis le printemps\", selon un syndicat.",
-      "image": "https://www.franceinfo.fr/pictures/GG9dNHfOER-phBE6aSTcPFFTYZ4/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/29/6b3404d5d4f96263709936.jpg",
-      "published_at": "2026-12-29T20:14:29+01:00",
-      "source": "France Info",
-      "category": "Économie",
-      "id": "fdd39309715f"
-    },
-    {
-      "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
-      "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
-      "summary": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les Cubano-Américains craignent aussi pour la vie de leurs proches, en cas de nouvelle offensive lancée par Donald Trump.",
-      "image": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg",
-      "published_at": "2026-12-29T20:00:05+01:00",
-      "source": "Le Monde",
-      "category": "International",
-      "id": "74d0191eb000"
-    },
-    {
-      "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
-      "url": "https://www.franceinfo.fr/faits-divers/meurtres/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-en-pleine-rue-a-cannes_8348930.html#xtor=RSS-3-[lestitres]",
-      "summary": "Il a été assassiné au volant de sa voiture dans le centre-ville. L'auteur des coups de feu a été interpellé, selon le procureur de Grasse.",
-      "image": "https://www.franceinfo.fr/pictures/h7zCIw-rqg_POAL64jDBmai0rWE/287x0:3050x1554/432x243/filters:format(jpg)/2026/12/29/6b33fc2993fa5574702451.jpg",
-      "published_at": "2026-12-29T19:53:22+01:00",
-      "source": "France Info",
-      "category": "Politique",
-      "id": "ee6f5eab2acf"
-    },
-    {
-      "title": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
-      "url": "https://www.liberation.fr/idees-et-debats/editorial/70-ans-du-planning-familial-un-pilier-necessaire-face-a-un-climat-deletere-20261229_IL4MB5EAVNC7ZI5CZP63BX2XHQ/",
-      "summary": "Face aux coupes budgétaires et aux menaces du Rassemblement national, il faut défendre l’association, qui depuis sept décennies sauve les existences des femmes.",
-      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200",
-      "published_at": "2026-12-29T18:38:28+00:00",
-      "source": "Libération",
-      "category": "Sport",
-      "id": "30746e9795fe"
-    },
-    {
-      "title": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
-      "url": "https://www.liberation.fr/international/afrique/affrontements-entre-jihadistes-au-sahel-le-jnim-a-connu-une-evolution-pragmatique-letat-islamique-pretend-appliquer-la-charia-tout-de-suite-20261229_2B7PHDBZMJA27MYHORAK6FZ4XI/",
-      "summary": "La guerre que se livrent la branche régionale d’Al-Qaeda et sa rivale a fait plus de 700 morts en 2026. Le chercheur Abdel Nasser Ould Ethmane Elyessa décrypte les divergences idéologiques et les ambitions politiques des deux organisations.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200",
-      "published_at": "2026-12-29T18:36:30+00:00",
-      "source": "Libération",
-      "category": "Tech",
-      "id": "1457fc60e120"
     }
   ]
 }
